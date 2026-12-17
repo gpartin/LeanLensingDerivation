@@ -1,0 +1,20 @@
+name = "LeanLensingDerivation"
+defaultTargets = ["LightDeflection"]
+
+[[lean_lib]]
+name = "LightDeflection"
+
+[[require]]
+name = "LeanGravityDerivation"
+git = "https://github.com/gpartin/LeanGravityDerivation.git"
+rev = "dc0c63d353f2d241147eff7d3fd59e23cf5a8c4d"
+
+[[require]]
+name = "LeanMetricDerivation"
+git = "https://github.com/gpartin/LeanMetricDerivation.git"
+rev = "baecb6ed73140d018e817291b609d29e85c48594"
+
+[[require]]
+name = "LeanMaxwellDerivation"
+git = "https://github.com/gpartin/LeanMaxwellDerivation.git"
+rev = "8ba1c40fa36fa88d01a8c658680f2f33d920c64f"
