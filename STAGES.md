@@ -1,5 +1,89 @@
 # Light deflection from C19
 
+## Route B · Weak-source onset and trailing energy
+
+## Route B · Trailing energy at fixed source strength
+
+[Proof guide](TRAILING_ENERGY.md) · [V2 scope](V2.md). The positive time-pair energy on shared links bounds the trailing share. Removing the tip preserves the verdict on a lasting positive slope. The exact force sum can be restricted to later updates in expanding lateral regions for the sign test. Proving its signed lower bound and identifying an outgoing direction remain open.
+
+[Proof guide](WEAK_ONSET.md) · [V2 scope](V2.md). **The weak-source signal is strictly inward at the second update across the full width at the tip cut.** It grows linearly with source strength at that time. The leading region's contribution to any valid slower measurement is bounded in magnitude by 1/n. The sign of the trailing energy at late times remains open. The proof uses the native two-site state, the Green-function reflection order, the full time-pair energy and the global transfer identity.
+
+## Route B · From global transfer to beam direction
+
+[Derivation](GLOBAL_MOMENTUM.md) · [V2 scope](V2.md). Direct spring transfer cancels in the full lattice sum. Two signed drives remain. The measured forward carrier moment is positive at every positive time under the weak-source hypotheses and geometric cut conditions. A positive linear margin implies both sustained inward centroid slope and nonvanishing energy in an inward sector. Its sign for the actual launch and the outgoing mode identification remain open.
+
+## Stage 14z follow-up · Signed force balance and clearance
+
+[Derivation](SIGNED_DRIVE.md) · [V2 scope](V2.md). The raw sideways transport has a signed force representation with an exact endpoint term. Arbitrarily late quiet samples suffice for the positive-floor test. Under convergence of weighted signed release, the energy approaches a residual faster than inverse time. A zero residual is an additional conclusion only under the quiet-sample condition.
+
+## Stage 14z · Energy near the detectors
+
+[Proof map](DETECTOR_BAND.md) · [V2 scope](V2.md). The exact bond squares give an energy bound for the raw transverse current and its four-sample filters. Clearance and capped signed weighted release in four depth layers suffice for convergence. The raw measurement separates lateral transport from exchange in the intervening slab.
+
+## Stage 14y · Accumulated force difference and complete passage
+
+[Derivation](BEAM_IMPULSE.md) · [V2 status](V2.md). The native mirrored update splits into direct spring, mean restoring force, unequal restoring coefficients and area coupling. A signed force sum and boundary terms recover the detector moment. Under summable quadratic costs and positive limiting powers, strict inward direction in the limit is equivalent to eventual separation with enough margin for all later contributions.
+
+## Stage 14x · Accumulated response of the forward pair
+
+[Proof map](FORWARD_PAIR.md) · [V2 status](V2.md). The exact interference term is bounded for two distinct fixed reference frequencies. A site-resolved four-sample filter recovers both forward components on the reference span. The native two-site launch requires more temporal structure. The signed response of the filtered field reduces to a mixed moment involving the accumulated odd force. The late sign is conditional.
+
+## Stage 14w · Populated transverse modes
+
+[Proof map](OCCUPIED_MODES.md) · [V2 status](V2.md). The four time multipliers exhaust the uniform transverse recurrence. The launch sees all four at symbol 22. Their single-mode currents have opposite directions. A driven recurrence tracks changes to each score. Convergence and the physical outgoing angle remain open.
+
+## Stage 14v · Transverse wave energy and exchange
+
+[Derivation and measurements](CARRIER_PASSAGE.md). Positive local energy, antisymmetric current, exact forcing work, downstream balance and the conditional remote estimate are proved. The external upstream checks give a net reversal from cutoff 30 to 31. An escaping mode still needs to be identified.
+
+## Stage 14u · Upstream passage
+
+[Four-bound test](UPSTREAM_PASSAGE.md). The finite inequalities exclude both absolute tail tolerances even with later recovery. Lean also gives a signed comparison conditional on two controlled, positive passages. Both limiting flux bounds remain unresolved.
+
+## Stage 14t · Full aperture
+
+[Derivation](FULL_APERTURE.md) · [Tables](APERTURE_TABLES.md) · [V2 plan](V2.md). Finite one-sided forward derivatives, the center comparison and a conditional passage criterion are proved. The external example covers seven planes and three launch depths through cutoff 26.
+
+## Stage 14s · Outward contributions
+
+[Proof and checks](OUTWARD_TAIL.md). The inward reserve covers the next three outward readings after update 18. The fourth reverses the running total. The finite obstruction is independent of tail convergence.
+
+## Stage 14r · Signed weak-source calculation
+
+[Calculation and proof map](SIGNED_RESPONSE.md). The third-update force and coupling both contribute inward for the stated launch. A row-independent floor defeats the earlier norm test. Lean proves the conditional sign and tail criteria. An independent interval calculation encloses the derivatives through update 14. Stage 14s evaluates the following block.
+
+## Stage 14q · Collective field estimate
+
+[Bound and proof map](COLLECTIVE_BOUND.md). The joint estimate encloses the third-update remainder using only the two input layers. There are now separate third-tick and full-passage tests, a signed alternative, and an explicit fixed-time weak-source coefficient for the two-site launch. Stage 14r compares these slopes for one preparation. Uniform control of the remainder is open.
+
+## Stage 14p · Third update and the accumulated direct transfer
+
+[Calculation and sign tests](THIRD_UPDATE.md). The exact two-layer recurrence isolates the force and mixed terms and fixes the sign and scale of direct exchange across mirrored receivers. Local transverse χ decay forces a specific limiting sum of the projected changes. A signed weighted bound now suffices for the direct convergence step under decay and no overshoot. Neither the full third sign nor the required all-time estimates follow yet for the prepared pulse.
+
+## Stage 14o · Signed transfers on the six-site screen
+
+[Proof and scope](LINK_TRANSFERS.md). For the V1 weak-source family, direct χ work contributes strictly between 55% and 95% of the first inward difference. The exact 42 paired records preserve direction at every cutoff. Cancellation requires the remaining signed sum to exceed 155% of that difference after separating the repeated direct term. Uniform upper bounds and convergence for the actual records remain open.
+
+## Stage 14n · Fixed-screen field differences
+
+[Derivation and tests](MIRROR_DECAY.md). The background contrast, the onset and its source derivative, the exact two-field difference law, and the obstruction to a fast kick envelope are proved. The decay-rate equivalence assumes a geometric force bound. The inward-sign theorem requires separate control of the individual link pulls and field changes throughout the late record. Its hypotheses are open.
+
+## Stage 14m · Mirror comparison on the V1 screen
+
+[Derivation and hypotheses](MIRROR_SCREEN.md). The reflection cancellation, per-update bound, necessary cost of reversal and fixed-time source derivative are proved. The all-cutoff sign requires a summable outward envelope and strict rate gap. The finite negative limit also uses fixed-strength convergence of the overlap sum. This is a local extension of 14i. The downstream questions of 14L are independent.
+
+## Stage 14L · Transmission and downstream growth
+
+[Proof map](TRANSMISSION.md). The positive channel result and the sign changes at the support edge are proved. The transmission criterion, spatial growth law and far-detector coefficients are conditional. The next target is a time estimate at fixed depth for the actual two-site launch, followed by control of loss and return crossings across successive layers.
+
+## Stage 14k · Downstream transmission
+
+[Full derivation and limits](FLYBY.md). The all-component aperture, signed work balance and front geometry are proved at finite time. The infinite-time angle, forward-only correction and necessary growth tests have explicit hypotheses. The next task is to derive the signed lateral response over long downstream slabs, with a proof of positive transmitted signal, control of the time tails and a treatment of repeated crossings.
+
+## Stage 14j · Weak deflection coefficient
+
+[Proof map and assumptions](EINSTEIN_COEFFICIENT.md). Completed the two-branch bound, the test for abruptly changing optical weights, the early lattice limit, and the conditional full-screen criterion and cost bound. The late signed limit, forward normalization and distant outgoing measurement are open. This extension is separate from the V1 submission.
+
 ## Research question
 
 Send a narrow light signal past a positive point source. In the ambient frame, let z run from −L to L and launch parallel to the z axis at transverse coordinate b > 0. Increasing b points **away** from the source. Determine the sign and size of the outgoing angular change per unit source strength. No geodesic equation, fitted lensing coefficient or prescribed photon force is an input.

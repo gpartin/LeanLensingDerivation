@@ -1,5 +1,193 @@
 # Adversarial review
 
+## Route B · Weak-source review
+
+## Route B · Trailing-energy review
+
+* **Shared links.** The tip and the trailing strip include opposite ends of a common link. Their energy shares cannot be read as two independent traveling packets. The error 176 / 400ⁿ is absolute. A half-share in the limit needs a relative error estimate or surviving forward energy.
+* **Threshold.** A positive lower bound on the slope is weaker than convergence. The forward and trailing slopes pass this test together. They need not agree in value. The speed assumption excludes a fixed detector and the fastest front.
+* **Sign.** The difference energy in the wings is only a necessary test. A phase mismatch can cancel the signed overlap. Removing early terms from the local force sum retains their propagated influence through later states.
+* **Scope.** The entire calculation uses the transverse χ carrier and the native two-site launch. A claim about the outgoing Maxwell pulse still requires survival, identification and stability. See [the exact statements](TRAILING_ENERGY.md).
+
+* **Signal location.** The positive derivative at update 2 is for the complete lateral moment beyond the tip cut, including the links reaching forward. Local off-axis fields at the leading depth are still zero. No local trajectory or asymptotic angle follows.
+* **Source term.** The point-source contribution to the matter response is included at the origin. The two-step argument uses the launch-side splice and retains complex interference before squaring. The path ordering proof is specific to this time and region.
+* **Cut motion.** The bound 1/n applies to the fastest cut and to its contribution using the full forward denominator. A slower cut may have a different limit. A vanishing angular bound does not imply a negative lateral moment, nor does it prove that the leading energy vanishes.
+* **Order of limits.** The finite-time source derivative is exact. A signed growth estimate uniform in time at positive strength remains absent. [Proofs and open questions](WEAK_ONSET.md).
+
+## Route B review
+
+* **Signal.** The new current is for the launched χ polarization. Work includes changes caused by the other field and on-site forces. A full-system momentum conservation claim would require a separate proof.
+* **Returns.** Equal total vectors and equal component lengths can have opposite transmitted lateral signs. The Lean example tests kinematics only. The rear correction retains all omitted energy, including slow components.
+* **Positivity.** The link proof covers an instantaneously dark χ tip. It proves strict finite-time positivity in the allowed cutoff range. Vanishing energy at infinity remains possible. A positive denominator in the limit formula is an additional hypothesis.
+* **Scope.** A fixed strength near zero allows a single neighborhood for every finite time. This does not exchange the strength and time limits. The linear margin and impulse limits are hypotheses. Moving the cutoff can select different modes. A centroid of χ energy need not equal an asymptotic Maxwell scattering angle. See [Route B](GLOBAL_MOMENTUM.md).
+
+## Stage 14z follow-up review
+
+* **Aperture.** Squared-amplitude cancellation uses complete slices with all active neighbors. The spring cancellation removes only internal transfers. The two physical slab boundaries remain.
+* **Time limits.** The finite identities retain the endpoint. A finite limit of time-weighted release allows a nonzero residual. A uniform upper bound and arbitrarily late quiet samples give clearance. No decay rate for the actual nonlinear launch has been assumed.
+* **Direction.** The signed floor transfers to cumulative sideways transport, even with late returns, under the quiet-sample hypothesis. Brightness shifts due to exchange and the distant outgoing angle remain separate. The exact zero-source control gives no sign at positive source strength.
+* **Scope.** No simulation or numerical enclosure supplies the remaining inequalities. See [the derivation](SIGNED_DRIVE.md).
+
+## Stage 14z review
+
+* **Local versus global.** The four-layer bound uses the full active aperture, weighted by distance from the launch axis. Decay at each fixed site is insufficient.
+* **Release and returns.** The finite identity keeps the last weighted energy term. Release includes signed exchange and internal transport. The proof uses a record-low estimate under clearance. A cap on ordinary net release is insufficient.
+* **Stored energy.** The moment left in the slab has an explicit bound. The power normalization needs strictly positive limits. A change in the centroid alone can result from uneven withdrawal of energy across the beam.
+* **Scope.** The physical slab split applies to raw transverse χ. The filter bound allows arbitrary complex coefficients without asserting a pure outgoing channel. The actual release cap and the sign tests remain open. See [the proof guide](DETECTOR_BAND.md).
+
+## Stage 14y review
+
+* **Initial imbalance.** Nonzero onset follows for three specified pairs under weak positive source and impact conditions. Later cancellation requires their transverse difference to fade. It does not settle the energy direction.
+* **Endpoints and support.** The weighted force formula retains both time boundaries and the initial filtered velocity. The growing aperture includes every relevant crossing. No sitewise limit is exchanged with an unbounded spatial sum.
+* **Scope of the test.** The margin theorem uses two summable cost sequences on each plane. It retains all subsequent cutoffs at one fixed strength. Positive limiting powers are required for the converse. The launch-specific cost estimates and sign are open.
+* **Earlier reversal.** The unfiltered detector agrees exactly with Stage 14v. The restriction to cutoffs after 31 depends on the earlier finite inequalities. No reversal is transferred to the reference selector. No simulations were used. See [the derivation](BEAM_IMPULSE.md).
+
+## Stage 14x review
+
+* **Dropped interference.** The two fixed components share a bond. The exact current includes their cross term. Its bound depends on the frequency separation. It cannot be applied uniformly to an evolving pulse.
+* **Lost orientation.** A reflected history has the same diagonal weighted sum and the opposite lateral moment on a symmetric patch. Zero moment for the common profile gives no zero-bending result for the packet.
+* **Filter leakage.** Calibration holds at four laboratory time multipliers. The causal front disproves a joint four-tone representation from launch. The diagnostic needs three future samples and has no general outgoing-energy guarantee.
+* **Limits.** The signed test retains changing denominators. Both powers need positive signs. A finite-cutoff derivative need not be uniform in time. Strict finite signs alone allow a vanishing limiting angle.
+* **Scope.** The transverse χ current omits other channels. The force history includes the coupled dynamics. No full-pulse direction, asymptotic angle or deflection coefficient is claimed. See [the derivation](FORWARD_PAIR.md).
+
+## Stage 14w review
+
+[Populated transverse modes](OCCUPIED_MODES.md). Phase signs alone do not fix currents. The proof restores the laboratory χ rotation and checks both crossing depths. The real carrier symbol is 22, the time polynomial is degree at most four with four distinct roots, and the score of the actual two-layer launch is initially nonzero for each. The homogeneous tangent calculation concerns aligned rotating fields. The nonlinear pulse, the stationary-χ transverse preparation and the vacuum Maxwell history have different hypotheses. A score has arbitrary normalization. It cannot be counted as energy, assigned an escape probability or added incoherently. The force residual in the exact recurrence still needs a physical estimate.
+
+## Stage 14v review
+
+[Transverse wave](CARRIER_PASSAGE.md). The chosen polarization has zero blank and a nonnegative energy. Neither property identifies outgoing radiation in a populated background. The work term includes self-interaction. Changes of sign occur even at positive denominators. Forward-only and net disagree at cutoff 50. The interval check compares the actual forces with energy minus net transfer, including first derivatives. Lean proves conditional reversal and far-plane estimates. No bound at infinity follows from a cutoff of 50.
+
+## Stage 14u review
+
+[Upstream passage](UPSTREAM_PASSAGE.md). A negative blank-subtracted reading cannot support a positive-weight center. It does not establish outward travel. Distinguish a temporary loss from failure of an absolute control, which persists after later cancellation. The tests retain both crossing directions, every link on each cut and the point-source term. All finite inequalities are external. The signed test still needs control of both passages and the sign of a remaining series.
+
+## Stage 14t review
+
+[Full aperture audit](FULL_APERTURE.md). The six-site sign can differ from a plane-pair sign. Selecting forward crossings before blank subtraction can still leave negative contrast, so the checker withholds those centers. At zero-current ties a right derivative replaces the two-sided shortcut. All seven planes are reported, including a pair where net and forward disagree. No uniform late-work bound, mode separation or far-field sign is claimed.
+
+## Stage 14s review
+
+[Cutoff reversal](OUTWARD_TAIL.md). Positive work alone can overstate the risk of reversal. All four entries at 19–22 have positive lower bounds and the signed total at 22 is positive. The check compares two current formulas on common fields and overlaps the prior kernel enclosure. Lean verifies conditional implications. The numerical bounds remain external. The detector samples one component on six fixed sites and cannot determine the outgoing angle.
+
+## Stage 14r review
+
+[Signed weak-source calculation](SIGNED_RESPONSE.md)
+
+| Question | Finding |
+| --- | --- |
+| Is the factor of six in the Green function justified? | The normalized Laplacian uses weight w/6. The original force stencil uses w. The code checks the harmonic identity away from both mirror sources. |
+| Can the odd derivative discard a real source contribution? | At zero strength the preparation is mirror symmetric. The signed work reverses under reflection, so its linear response annihilates even inputs. This reasoning is limited to first order. |
+| Does the large norm indicate outward bending? | It bounds magnitude. The direct and mixed signed terms are both inward at the third update. The mirror exchange is already included. |
+| Could varying the rows rescue the test? | The lower estimate retains only entries independent of all three row choices. Its weak-source coefficient already exceeds 129 times the early slope in this example. |
+| Is the script verified by Lean? | No. The Fourier enclosure, translation into integer interval formulas and specific inequalities require separate review. Lean checks the general implications with explicit premises. |
+| Does a negative prefix settle lensing? | The result concerns a fixed six-site component-0 detector and one preparation. Late work, convergence, and an outgoing angle are separate questions. |
+
+## Stage 14q review
+
+[Collective force estimate](COLLECTIVE_BOUND.md)
+
+| Question | Finding |
+| --- | --- |
+| Are any stencil terms omitted? | The two oriented endpoint weights reconstruct the original detector sum. The mixed and direct terms use the same exact coupled update. |
+| Does the regrouping change the governing equations? | The row shift cancels algebraically. A common real multiple of χ cancels by endpoint symmetry. Different multiples at the two ends need a separate argument. |
+| Is the direct exchange across the three mirror pairs counted twice? | The new estimate already includes it. Subtract B once to bound the previous residual R. |
+| Must the estimate always improve the old bound? | No. The signed interval intersection can only narrow the old interval. Each constituent estimate alone may be loose. |
+| Does 2.1 guarantee inward bending? | Only an appropriate bound relative to the early difference at every cutoff yields persistence of the fixed-screen reading. Stage 14r supplies an example comparison. |
+| Can the weak-source limit be taken over the entire pulse? | Fixed-time limits are proved for the symmetric two-site launch. A uniform tail estimate is still needed. An excessive coefficient rules out that sufficient test alone. |
+
+## Stage 14p review
+
+[Field calculation, tests and open estimates](THIRD_UPDATE.md)
+
+| Question | Finding |
+| --- | --- |
+| Was a future layer or an imposed trajectory used to predict the third reading? | The free update eliminates layer 4 using layers 2 and 3. All force terms remain in the formula. |
+| Does ordering the launch-aligned projections order the complex magnitudes? | A separate squared-magnitude derivative proof accounts for the imaginary part and supplies the strict order for sufficiently weak positive sources. |
+| Is the outward term the whole current joining the receivers? | It isolates one direct stencil interaction. The residual includes the other direct neighbors, all area and on-site forces, and mixed work. |
+| Did the 1.55 threshold change? | The remainders differ by a known direct part and the three separated exchanges. The predicted reading is identical. |
+| Is the sum of changes the accumulated reading? | No. A negative direct term returning to zero has a positive total change. The reading also depends on the timing of the changes and mixed work. |
+| Can the endpoint term be dropped because χ fades? | Decay alone does not imply that N times the half-screen tends to zero. The convergence argument uses the weighted bound and no overshoot. |
+| Is sustained deflection established? | Persistence on the fixed screen is conditional. The full third sign, later estimates and a far-field angle remain open. |
+
+## Stage 14o review
+
+[Signed link comparisons](LINK_TRANSFERS.md)
+
+| Question | Finding |
+| --- | --- |
+| Does one incoming pair dominate the early sign? | The strict share bounds hold separately on each of three pairs. Their magnitudes may differ. |
+| Can the signs be an artifact of summing the screen? | For the symmetric two-site launch with the source off, each paired record vanishes at every tick before summation. |
+| Are there 42 independent physical bonds? | There are 42 projected comparisons. A bond joining mirrored sites occurs at both endpoints with reversed orientation and projection. |
+| Is the 155% threshold an energy gain? | The centered current includes the same two-layer term in adjacent ticks. The threshold applies only after removing this term from the remainder. |
+| Is a reversal guaranteed once that lower bound is exceeded? | No. At each cutoff the exact threshold is the early inward difference plus its direct part. |
+| Does the proof cover later times unconditionally? | The decomposition and necessary reversal test do. The persistence test assumes all signed records converge and their running upper bounds are small enough. |
+
+## Stage 14n review
+
+[Proof and scope](MIRROR_DECAY.md)
+
+| Question | Finding |
+| --- | --- |
+| Is the background contrast an all-time statement about the packet? | Only the unspliced background has that explicit contrast at every time. The packet inherits it at the screen on layer 2. |
+| Which part favors the source on layer 3? | The real transverse χ projection after removing a common nonzero complex factor. The derivative is taken in source strength at fixed time. |
+| Does the 3/5 result measure a decay exponent? | No. If the gap fades, at least one later scaled acceleration difference exceeds the proposed envelope anchored to the first kick. A larger prefactor or a late onset remains possible. |
+| Does an exact local acceleration control every detector link? | The net kick can contain cancellations among neighbors. The detector test separately bounds inputs from both ends of each link. |
+| Are the cancellation conditions guaranteed by small acceleration alone? | No. Both complex sums in the fading test have to cancel under the geometric hypothesis. |
+| Can a persistent field difference identify bending? | The period-three control outside the launch family has a persistent transverse Ψ gap and zero current. |
+
+## Stage 14m review
+
+[Proof scope and remaining hypotheses](MIRROR_SCREEN.md)
+
+| Question | Finding |
+| --- | --- |
+| Does the source have to respect the mirror symmetry? | No. At positive strength the proof pairs readings in the same history by reflecting their labels. Only the zero-strength control uses symmetry of the actual launch. |
+| Can this cancellation remove the error in the earlier source-off comparison? | No. The change of reference is essential. The reflected comparison has an exact factor of minus two. |
+| Does a large symmetric signal disappear completely? | Equal paired readings cancel. A common contribution can still multiply an asymmetric change in the other factor. |
+| What if a series diverges but its Lean sum defaults to zero? | The sign argument proves summability of positive rates from the common envelope. The finite-limit theorem separately requires summability of the overlap bound. |
+| Does the signed test cover all arrival directions? | It covers the component-0 six-site screen only. Full-plane flux and a far-field angle remain separate. |
+
+## Stage 14L review
+
+[Transmission tests and scope](TRANSMISSION.md)
+
+| Question | Finding |
+| --- | --- |
+| Does the earliest signed reading have to be positive? | No. The axial contrast includes a rotating factor that gives both signs within the stated three-plane test. |
+| Can an early negative difference establish reflection? | No. The matching blank carries work as well. |
+| Is the transverse-channel lower bound a net brightness bound? | It counts positive crossings of one channel. The full signed contrast has no proven lower bound for this launch. |
+| Does summability along the front justify summing time at one plane? | No. The inlet and layer estimates remain conditions in the chain theorem. |
+| Does a decaying gravitational force imply a zero outgoing angle? | The zero test requires decay of the layer response of the moving pulse. That is a different quantity. |
+| Does the calculation set the coefficient to four? | The net and forward formulas use independent field sums. The downstream limit holds the launch fixed. The necessary benchmark identity, upstream limit and calibration remain open. |
+
+## Stage 14k review
+
+[Two-plane measurement](FLYBY.md)
+
+| Question | Resolution |
+| --- | --- |
+| Does a finite aperture miss energy on the outermost bonds? | One extra neighbor shell covers both endpoints. Enlarging it does not change the answer at a fixed cutoff. |
+| Could the background itself cross the plane? | The matched unlaunched evolution is subtracted at each strength. The source-off moment vanishes by reflection. |
+| Is all work measured by one field component? | All three components are summed. The first moment covers the impact direction for the aligned geometry. |
+| Is the net flux a count of forward arrivals? | Forward and return currents are separated per link and tick before blank subtraction. Repeated crossings remain possible. |
+| Is a conserved native energy assumed? | The discrete remainder is retained and the two planes can have different totals. |
+| Does the zero extremal moment imply a visible straight flash? | No brightness lower bound is proved at that boundary. |
+| Does the measured angle establish a scattering limit? | The time limit requires summability and positive net contrast. Detector separation growing relative to impact alone does not send both endpoints far from the source. The forward-only correction has its own hypotheses. |
+
+## Stage 14j review
+
+[Coefficient test](EINSTEIN_COEFFICIENT.md)
+
+| Challenge | Finding |
+| --- | --- |
+| Fit the mass scale to the bending | The point clock fixes μ. Matching to the mass inferred from independent matter dynamics remains a separate test. |
+| Tune the ambient radius or weight | The prepared positive family obeys the strict 8/3 inward bound. At the pinned reference even abrupt passive switching fails in the linearized phase. Coherent mixing is outside that proof. |
+| Count the spatial ruler again | Metric already contributes to the normalized index. The native impact labels coordinate lines. Physical ranging and the outgoing angle require a separate argument. |
+| Mistake an inward step for inverse-impact bending | The leading contributions cancel in the first paired readings. The six-site detector measures one transverse component near the tip. |
+| Exchange the weak, long-time and large-offset limits | The one-factor limit is first proved at fixed cutoff. Summability and positive forward normalization are explicit hypotheses for the complete record. The cost floor has offset-dependent cutoffs. |
+| Claim all of LFM fails the benchmark | The optical bound applies to two independent phase angles. The full pulse still needs a far-field energy measurement. |
+
 ## Stage 14i review
 
 [The bounds](SURVIVING_BOUNDS.md) apply to the signed, cumulative component-0 work at six sites.
@@ -128,7 +316,7 @@ No high or critical logical defect was found in the scoped theorem. The findings
 5. **Check signs and factors of two.** `reflected`, `noSource`, `noFlight`, `outwardAngle` and `distant` test reflection, null controls, finite length and large distance. The angle comes from arctan of the gradient ratio. Reflection is a check of the signed formula on the other side. The logarithmic construction is proved for b > 0.
 6. **Change the detector weights.** `meanPositive` requires a lit, nonnegative, one-sided aperture. A symmetric two-sided aperture can cancel the signed effect. `reversalCost` bounds the transverse residual required for a nonpositive reading relative to that finite reference bundle. This does not rule out such a residual.
 7. **Check rounding independently.** `rootBracket` and `coefficient` use rational bounds. The separate decimal diagnostic in `check_sign.py` evaluates the symmetric stiffness matrix directly. The coefficient is about +0.0297516165 with the required population response and −0.36908398 with population artificially fixed. The diagnostic is a check on the algebra and uses no simulated histories.
-8. **Audit proof integrity.** Run `python verify.py`. It builds all 104 proof modules and examines the compiled declarations, permitting only propext, Classical.choice and Quot.sound. Imported projects can emit pre-existing linter and module warnings.
+8. **Audit proof integrity.** Run `python verify.py`. It builds all 125 proof modules and examines the compiled declarations, permitting only propext, Classical.choice and Quot.sound. Imported projects can emit pre-existing linter and module warnings.
 
 ## Next proof target
 

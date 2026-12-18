@@ -2,6 +2,50 @@
 
 [Start with the five V1 theorems and the source map](LEANPOOL.md). G. D. Partin directed this work. AI assistants wrote the Lean proofs.
 
+**[Weak-source onset and the leading edge](WEAK_ONSET.md)** The weak-source signal is strictly inward at the second update across the full width at the tip cut. It grows linearly with source strength at that time. The leading region's contribution to any valid slower measurement is bounded in magnitude by 1/n. The sign of the trailing energy at late times remains open.
+
+**[V3 research checkpoint](V3.md)** `v3.0.0-research` freezes the proof through the trailing-energy test. The long-time direction remains open.
+
+**[Route B · Global momentum and outgoing energy](GLOBAL_MOMENTUM.md)** The native pulse starts forward. For weak sources the forward energy stays strictly positive at every reachable forward cut through the tip at finite time. The signed transfer law retains exchange and returning energy. The long-time inward sign remains open.
+
+**[Does the trailing energy keep an inward direction?](TRAILING_ENERGY.md)** The trailing region retains a share of the measured energy. A persistent inward slope requires an imbalance in parts of the beam that move away from the original axis. Its sign remains open.
+
+**[Stage 14z follow-up · Signed forces and clearance](SIGNED_DRIVE.md)** The internal spring terms cancel in the sideways balance. The remaining drive separates restoring differences, area coupling and spring transfer across the slab boundaries. The sign test allows late returns. The nonzero-source sign and clearance remain open.
+
+**[Stage 14z · Where does the energy go?](DETECTOR_BAND.md)** The raw two-plane reading separates sideways energy transport, uneven energy exchange and energy still between the planes. One bound on energy in four depth layers controls all later readings under explicit conditions. Sustained inward bending remains open.
+
+**[Stage 14y · Accumulated force difference](BEAM_IMPULSE.md)** If the sides settle together, later forces cancel the first imbalance at the three entrance pairs. The timing of those forces still enters the energy crossing. A test for sustained inward direction now covers all later cutoffs and the limit under explicit tail bounds. The actual sign remains open.
+
+**[Stage 14x · The forward pair](FORWARD_PAIR.md)** The two steady reference waves together carry positive cumulative current at late times. Their common spatial profile loses all lateral information. For the localized launch the sideways signal depends on the difference between the forces on mirrored sites. Sustained inward bending remains open.
+
+**[Stage 14w · Populated transverse modes](OCCUPIED_MODES.md)** The two-site launch has four nonzero initial mode readings. At the chosen wavelength two isolated modes carry transverse χ energy forward and two carry it back. [Full V2 status and remaining work](V2.md).
+
+**[Stage 14v · Transverse wave energy](CARRIER_PASSAGE.md)** A positive energy balance separates transport from work on the launched polarization. Both net readings stay positive through the tested reversal at 30–31. The escaping direction remains open.
+
+**[Stage 14u · Upstream pulse](UPSTREAM_PASSAGE.md)** The forward response is inward through cutoff 34 in the tested window. Positive contrast fails at the near plane at 35 and the far plane at 50. Both absolute bounds fail under the external interval checks. The final direction remains open.
+
+**[Stage 14t · Full aperture and outgoing direction](FULL_APERTURE.md)** The local reversal coexists with an inward two-plane response for selected detector pairs. Other pairs disagree. The final outgoing direction is open. [Proposed V2 milestones](V2.md).
+
+**[Stage 14s · The accumulated reading reverses](OUTWARD_TAIL.md)** For the Stage 14r launch the detector turns outward at update 19 and its running total turns outward at 22. This rules out an inward sign at every cutoff under the independently checked derivative bounds. The final transmitted direction is open.
+
+**[Stage 14r · Testing the collective estimate](SIGNED_RESPONSE.md)** For one two-site launch, the unsigned test fails at update three for every row choice. The signed weak-source calculation gives an inward running reading through update 14. See Stage 14s for the later reversal.
+
+**[Stage 14q · A collective bound on the remaining forces](COLLECTIVE_BOUND.md)** Signed pulls are gathered by site before estimating the joint direct and χ–Ψ work. A uniform bound on two sums of squared field quantities suffices for a persistent inward screen reading. Stage 14r tests that condition for the example launch.
+
+**[Stage 14p · What the third update does](THIRD_UPDATE.md)** The two available layers determine every third-tick link reading. Direct χ exchange across the three mirrored receiver pairs contributes outward by less than 0.1% of the earlier direct χ advantage. Stage 14r evaluates the full third reading for one launch.
+
+**[Stage 14o · Which transfers favor the source?](LINK_TRANSFERS.md)** On all three incoming mirror pairs, both direct χ work and the χ–Ψ coupling favor the source at onset. There is now a quantitative test for reversal. The sign through the full pulse remains open.
+
+**[Stage 14n · How fast can the mirrored fields come back together?](MIRROR_DECAY.md)** The source-side transverse χ projection is larger at onset. The equations impose a necessary lower bound on later acceleration differences if the field gap closes. A decay law for the full launch and sustained bending remain open.
+
+**[Stage 14m · Can the two sides cancel?](MIRROR_SCREEN.md)** On the V1 six-site screen the product of two reflected differences cancels exactly at every update. The cumulative sign test now only needs to bound outward contributions. The long-time estimates for the actual pulse remain open.
+
+**[Stage 14L · Which signal reaches the far detector?](TRANSMISSION.md)** The transverse channel carries positive work across every downstream plane. The earliest signed reading across all components changes sign with the rotating background. We derive conditional net and forward-only coefficients. Full passage and the physical coefficient are open.
+
+**[Stage 14k · Follow the pulse across two downstream planes](FLYBY.md)** The expanding aperture captures every link that can carry excess work through each plane at any finite cutoff. All three field components contribute. The two-plane angle has an exact correction for return crossings. A nonzero limiting net angle response requires the later spatial moments to grow with detector separation at fixed impact. The full-pulse coefficient remains open.
+
+**[Stage 14j · Can C19 recover the coefficient 4?](EINSTEIN_COEFFICIENT.md)** At equal clock strength, the prepared two-mode optical family falls short of the weak-field benchmark. In the original lattice update the early sideways response decays faster than inverse impact distance. We derive the late work required for a given coefficient on the six-site screen. The outgoing angle of the complete pulse remains open.
+
 **[Stage 14i · How much change would erase the inward signal?](SURVIVING_BOUNDS.md)** We compare the two-plane pulse with the identical launch at zero source strength. A joint change of force and displacement is too small to reverse the initial inward reading on its own at any fixed cutoff for sufficiently weak sources. Terms involving one changed factor can still compete with the initial signal. We derive a lower bound on the change required for reversal and a sufficient all-time test. The uniform estimates and the final direction of this pulse remain open.
 
 **[Stage 14h · Does the inward signal last?](ACCUMULATION.md)** Part of the changing χ and Ψ interaction cancels when the measured fields fade. The remaining changes and boundary transfers determine whether the early inward reading persists. The exact test now covers the six-site detector and, separately, any region containing the full disturbance at a finite time. The long-time sign for the actual pulse remains open. [V1 proof guide](LEANPOOL.md)
