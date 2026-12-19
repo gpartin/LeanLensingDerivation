@@ -1,5 +1,7 @@
 # LeanLensingDerivation — Gravitational lensing in C19
 
+[Explore the research](https://emergentphysicslab.com/blog/lensing-part-2-does-the-rest-of-the-pulse-bend) · [Support the lab monthly](https://emergentphysicslab.com/sponsor)
+
 [Start with the five V1 theorems and the source map](LEANPOOL.md). G. D. Partin directed this work. AI assistants wrote the Lean proofs.
 
 **[Stage 14i · How much change would erase the inward signal?](SURVIVING_BOUNDS.md)** We compare the two-plane pulse with the identical launch at zero source strength. A joint change of force and displacement is too small to reverse the initial inward reading on its own at any fixed cutoff for sufficiently weak sources. Terms involving one changed factor can still compete with the initial signal. We derive a lower bound on the change required for reversal and a sufficient all-time test. The uniform estimates and the final direction of this pulse remain open.
