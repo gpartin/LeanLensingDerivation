@@ -1,5 +1,7 @@
 # LeanLensingDerivation — Gravitational lensing in C19
 
+[Explore the research](https://emergentphysicslab.com/blog/lensing-part-2-does-the-rest-of-the-pulse-bend) · [Support the lab monthly](https://emergentphysicslab.com/sponsor)
+
 [Start with the five V1 theorems and the source map](LEANPOOL.md). G. D. Partin directed this work. AI assistants wrote the Lean proofs.
 
 **[Weak-source onset and the leading edge](WEAK_ONSET.md)** The weak-source signal is strictly inward at the second update across the full width at the tip cut. It grows linearly with source strength at that time. The leading region's contribution to any valid slower measurement is bounded in magnitude by 1/n. The sign of the trailing energy at late times remains open.
