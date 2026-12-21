@@ -1,6 +1,30 @@
 # Light deflection from C19
 
-## Route B · Weak-source onset and trailing energy
+[Launch contribution](PUSH_BALANCE.md) and [transport bound](TRANSPORT_BOUND.md) verified. [No uniform calibration from initial motion](MOBILITY.md). [Fixed large launches are unstable](STABILITY.md). [Full-density escape criterion](ESCAPE.md) extends failure to all pushes for |a| >= 12. [Reflected current and exact cancellations](PAIR_REFLECTION.md) verified. [Optical reflection and four-plane bound](OPTICAL_REFLECTION.md) and [sharp launch limit](LAUNCH_EDGE.md) verified. [Maxwell endpoint identity](PACKET_BALANCE.md) checked separately. [Charge crossing bound](CORE_PASSAGE.md) verified. [Periodic wave transfer](METRIC_TRANSFER.md) excludes direct replacement and unchanged superposition. [Mixed onset](MIXED_ONSET.md) is outward for the finite retained wave at first response. [Core onset](CORE_ONSET.md) shows a fixed transverse peak and outward deformation. [Next response](CORE_SPLIT.md) separates the peaks and reverses the matter center inward. [Signed return](CHARGE_TURN.md) gives one inward step with a remaining outward deficit. [Charge recovery](CHARGE_RECOVERY.md) crosses inward at reading 4 and gains further at 5. [Charge reversal](CHARGE_REVERSAL.md) gives an outward sixth increment and a negative mean over current endpoints 2 to 6. [Profile shift](CORE_FIT.md) and signed charge give opposite acceleration signs over fields 1, 3 and 5. [Accumulated response](ACCUMULATED_RESPONSE.md) reduces the optical reading to weighted force variations and compares it with two current endpoints. [Shared phase response](SHARED_SHEAR.md) identifies the common bond interaction and bounds both remaining contributions. [Clock gradient and optical response](CLOCK_BEND.md) uses Newton to normalize the four-cut calculation and retains the off-axis correction. [Optical gain](OPTICAL_GAIN.md) separates the early intensity change from the phase term on each detector. [Pulse response](PULSE_RESPONSE.md) separates the input population, clock phase and radial contributions on every finite record. [Late wave](PULSE_TAIL.md) bounds the projected correction and retains both final terms. [Front measurements](PULSE_FRONT.md) separate the initial outward secant from the direction after passage. [First interior transfer](PULSE_WAKE.md) proves an inward moment at the first upstream plane and zero one plane farther at the same cutoff. [Complete early readings](PULSE_RECORD.md) prove positive forward growth through one additional update and isolate the final layer in the angle. [Layer weights and force response](PULSE_SLICE.md) fix the early spring contribution and cancel interior storage across consecutive planes. [Local regulation](PULSE_REGULATION.md) bounds the direct population response and preserves the partial inward signs at both early planes. [Clock phase and population](PULSE_OVERLAP.md) strengthen both early partial moments and isolate the transverse product at D+5. [Three interactions](PULSE_INTERACTIONS.md) derives all three terms and reduces the early angle to six mirrored strip pairs. [Forward ratio](PULSE_RATIO.md) proves R > 9 and a negative part of the six-pair sum. The off-axis sign remains open. [Source comparison](PULSE_SOURCE.md) cancels interior coefficients exactly and isolates a signed boundary and point response. [Upstream source ordering](PULSE_GRADIENT.md) signs the far normalization contribution and bounds the complete early response. The total sign remains open. [Direct flyby](PULSE_FLYBY.md) bypasses early signs and identifies the weighted error for the full pulse. Stable-probe calibration and optical matching remain open.
+
+The earlier stage notes below record evidence. The original tag and all proof statuses are unchanged.
+
+## [Clock and ruler results](WAVE_STANDARD.md)
+
+The clock and conditional squared length and speed share one source map (pointScales, distantStandard). For the fixed native step, diagonalSlope excludes a nonzero derivative at zero wavenumber on any differentiable transverse branch. The isolated χ current divided by χ energy tends to zero under finite conversion (allPlanes, planeEnergy, noPositiveRate). Finding a physical reference signal on the populated exterior remains open. Full audit through this substep covers 302 modules and 15 pins.
+
+## Evidence through Stage 15D
+
+## Stage 15D | Separate push response from source response
+
+[Two-site derivation and controls](MOBILE_PAIR.md). Proved the first center displacement, minimum field input cost, exact χ separation on a leading ray, signed amplitude law and calibrated first response. Sustained motion, a bound core and an independent physical mass remain open.
+
+## Stage 15C | Charge transport and internal turning
+
+[Derivation](TURNING_CLOUD.md) | [Finite-window theorem](LightDeflection/CloudTest.lean). The equations connect internal turning to local charge transfer. A concentrated turning charge need not reproduce the broad-probe response.
+
+## Stage 15B | Coupled charge motion
+
+[Derivation and limits](BODY_CALIBRATION.md) | [Nonlinear comparison](LightDeflection/BodyCore.lean) | [Matched response](LightDeflection/BodyCalibration.lean). The finite-window response is established in the amplitude tangent. The exact nonlinear law compares matched launches with and without the source. Open work includes binding a vector cloud on this bath, bounding escaped charge and extracting a physical acceleration.
+
+## Stage 15 · Independent matter calibration
+
+[Proof guide](MASS_CALIBRATION.md) · [Compiled result](LightDeflection/MassCalibration.lean). The weak initial enclosed-charge response is 12m/R for the specified broad probe, independently of the enclosing patch. The same preparation at zero strength can lead to different responses as strength varies. The matched value agrees algebraically with a dispersion calculation. A measurement of physical GM from a falling body remains open. The research checkpoint and the earlier outgoing-direction question are unchanged.
 
 ## Route B · Trailing energy at fixed source strength
 
@@ -74,11 +98,11 @@
 
 ## Stage 14L · Transmission and downstream growth
 
-[Proof map](TRANSMISSION.md). The positive channel result and the sign changes at the support edge are proved. The transmission criterion, spatial growth law and far-detector coefficients are conditional. The next target is a time estimate at fixed depth for the actual two-site launch, followed by control of loss and return crossings across successive layers.
+[Proof map](TRANSMISSION.md). The positive channel result and the sign changes at the support edge are proved. The transmission criterion, spatial growth law and far-detector coefficients are conditional.
 
 ## Stage 14k · Downstream transmission
 
-[Full derivation and limits](FLYBY.md). The all-component aperture, signed work balance and front geometry are proved at finite time. The infinite-time angle, forward-only correction and necessary growth tests have explicit hypotheses. The next task is to derive the signed lateral response over long downstream slabs, with a proof of positive transmitted signal, control of the time tails and a treatment of repeated crossings.
+[Full derivation and limits](FLYBY.md). The all-component aperture, signed work balance and front geometry are proved at finite time. The infinite-time angle, forward-only correction and necessary growth tests have explicit hypotheses.
 
 ## Stage 14j · Weak deflection coefficient
 
@@ -129,14 +153,3 @@ Send a narrow light signal past a positive point source. In the ambient frame, l
 | 14i. [Interaction bounds](SURVIVING_BOUNDS.md) | Interior bound, signed reference comparison, quadratic error at each fixed cutoff, and minimum squared change for reversal | `intervalBound`, `netBound`, `cannotReverseAlone`, `reversalRequires` |
 | 14i. All-time criterion | Uniform bounds on detector inputs suffice for convergence. A strict margin gives sustained inward lateral readings. A positive forward total supplies a direction | `everyCutoff`, `weakPassage`, `sustainedRatio` |
 | Full off-center pulse | Open. Prove the uniform bounds and coefficient gap or bound the signed response more tightly. Verify forward total, outgoing component separation and aperture coverage | [Remaining estimates](SURVIVING_BOUNDS.md#what-remains-open) |
-
-## Proof plan and acceptance tests
-
-1. **Source.** Use Gravity's rotating, populated point history, including its energy derivative and its clock readout. Remove the stencil correction only off the source. Differentiate in strength at fixed mesh before taking the long-distance limit.
-2. **Optical response.** Resolve the same radius and population in Metric's outer characteristic. Use the actual radius-dependent population at fixed rotation load. Derive the change of the squared index from the clock and spatial metric together. Check sign and numerical bounds independently.
-3. **Wavefront.** Construct the incoming plane phase and its first correction. Differentiate it in both coordinates and show that the static optical dispersion residual and its strength derivative vanish at zero strength. Fix incoming transverse phase to zero and test uniqueness.
-4. **Angle.** Compute the outgoing angle from the phase gradient. Check the sign, zero flight length, distant endpoints and inverse impact dependence. Compare with the attractive weak-field benchmark using the same fractional clock dent.
-5. **Energy.** Check the vacuum Maxwell flux and the local occupied characteristic separately. Derive any alignment from the quadratic energy and the mode equations. A detector must have nonzero signal for its direction to count.
-6. **Packet transport.** Launch a finite-energy transverse packet on the very same occupied history. Bound full update error, mode conversion and concentration of its energy under joint mesh refinement. Prove convergence of an outgoing energy measurement to the phase prediction or exhibit a counterexample. A phase normal alone cannot close this stage.
-
-The first four stages target a weak optical calculation. The last two are required to claim deflection of a localized physical signal. A repulsive result, zero effect or obstruction is a valid outcome. Keep the vacuum Maxwell launch distinct from the rotating gravity background throughout.

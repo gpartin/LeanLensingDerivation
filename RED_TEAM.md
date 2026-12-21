@@ -1,6 +1,76 @@
 # Adversarial review
 
-## Route B · Weak-source review
+**[Late return test](RETURN_BOUND.md)**. The control cannot exactly retrace its full field. Energy beyond all four planes is positive at late times under the stated geometry. The signed readings and decay of the mixed terms remain open.
+
+**[Reciprocal measurement of the incoming impact](RADAR_MATCH.md)**. Ideal first-arrival timing fixes the planar reference scale. The signed energy at the two incoming receivers must be positive. The final turn remains open.
+
+**[Observer clock and distance audit](OBSERVER_AUDIT.md)**. Matched reference scales give the same weak turn. A quiet clock at the impact radius can normalize it. Operational matching and the complete light response remain open.
+
+**[Fixed launch under refinement](REFINED_FLIGHT.md)**. The geometric refinement preserves the exact initial samples. A fixed continuous physical waveform is incompatible with their nonvanishing change. Late control for the shrinking pulse is open.
+
+**[Late receiver measurements](FLIGHT_AUDIT.md)**. The [checked handoff](Checks/FlightAudit.lean) uses one flight and two recording cutoffs. The late bound for the actual launch remains open.
+
+## Can the existing optical ruler be used directly?
+
+[Only with its propagation hypothesis](WAVE_STANDARD.md). The high-frequency scaling of Metric's realized theorem cannot keep the native step at 1/19. The clock approaches its common reference, but defining a normalized outer speed of one does not select an actual signal. In the homogeneous fixed-step transverse problem the zero-wavenumber phase slope vanishes for differentiable branches and the isolated χ energy rate tends to zero. This is a restriction on the proposed readout. The full pulse contains other components and interference. No positive operational reference speed or general impossibility is established.
+
+## Deflection review | 18 December 2026
+
+**Verdict. Two independent physical measurements are missing. The final equality is undecided.** All 296 local modules passed the compiled declaration audit, including the 244-module research checkpoint and the later matter work. All 15 dependency pins passed. The risks below concern inference from those theorems. No false Lean theorem was identified. Older review entries document earlier experiments.
+
+### Critical 1 | There is no measured denominator yet
+
+[Stage 15B](LightDeflection/BodyCalibration.lean) bounds a normalized derivative of enclosed charge in the small-amplitude response between 0.34288 and 0.34289. Its `windows` theorem chooses buffers **for each** finite duration. It does not exhibit one moving object for all durations. [releaseTest](LightDeflection/MassCalibration.lean) allows positive, zero and reversed surface response by changing the earlier layer. [Stage 15C](LightDeflection/CloudTest.lean) allows arbitrarily small acceleration response despite concentration and internal turning over any prescribed finite window.
+
+[productCalibration](LightDeflection/PushProduct.lean) divides the first center acceleration derivative by a signed response to a field input. Reversing one real transverse input reverses both. Cancelling that factor leaves a local rest-frequency contrast. It does not convert a field input into translational momentum. [releaseSigns](LightDeflection/PushPhase.lean) admits inward, zero and outward readings with identical source-free histories and matching starting charges, using different transverse preparations at nonzero source. The [χ discrepancy](LightDeflection/PushGap.lean) is summable along one advancing ray only. This leaves the motion and energy of the core unresolved.
+
+Neither 0.3429 nor the clock potential is a measured mass conversion.
+
+### Critical 2 | There is no asymptotic numerator yet
+
+The [tip response](WEAK_ONSET.md) is inward at update two. The tip contributes at most 1/n to the later slope for the stated cuts. The [1/178 bound](TRAILING_ENERGY.md) concerns a fraction of retained carrier energy including links. The denominator could shrink. [weakPersistence](LightDeflection/TailPersistence.lean) is an equivalence at fixed weak strength. It proves neither side holds for the actual late pulse. Even a sustained lower bound would leave convergence, the weak derivative and the impact dependence open.
+
+[impulseHeading](LightDeflection/MovingBearing.lean) needs impulse limits, correction rates and a positive forward rate. Its observable tracks one transverse χ component. The [launch](LightDeflection/Packet.lean) splices a vacuum preparation into a populated background. The source-off shot still contains the entrance. A centroid change can come from selective energy withdrawal, conversion or the cut. **Consequence for 16.** Derive the complete transmitted angle including these effects. A sign at one offset cannot supply L.
+
+### High 1 | The tempting optical shortcut already fails
+
+[pinnedGap](LightDeflection/OpticalBound.lean) excludes the outward-positive target −4 for the clock-normalized two-mode angular mean, even with differentiable weights in the stated range at zero. For the specific normal-entry split, [actualMixture](LightDeflection/MassCompare.lean) gives inward magnitudes between 2.195 and 2.203 or between 1.703 and 1.710 under the two candidate mass conversions. Those are conditional comparisons. They provide neither an estimate of the true coefficient nor a no-go result for the full pulse. Avoid interpolating branch weights or adding a second clock factor.
+
+### High 2 | Fixed lattice data can change the physical experiment
+
+[opticalLimit](LightDeflection/Point.lean) differentiates the local squared index with source argument s/a at fixed mesh a, then refines. [The carrier calculation](OCCUPIED_MODES.md) uses a fixed lattice wavelength and a two-site launch. A fixed physical wavelength, width and impact require a scaling argument. Smallness at fixed mesh need not be uniform as a shrinks. A pointwise inverse-radius limit alone also gives no derivative estimate for slow acceleration. Both gates must justify their physical limits in the same χ-based units. Neither a site count nor a coordinate slope supplies that conversion.
+
+### High 3 | The target can be inserted by the readout
+
+Route B counts inward as positive. The earlier optical screen counts outward as positive. Fix the sign before comparing. A screen tail value solved backwards from −4 is a necessary target under that screen's assumptions. It cannot be used as an input. Use the calibrated impact and the source-subtracted incoming-to-outgoing change. Prove K > 0 before dividing. Only the final identity L = 4 K licenses the coefficient claim.
+
+### Decision
+
+The current results neither predict proximity to four nor guarantee it.
+
+## Earlier evidence
+
+## Stage 15D | Does matching the two charges select inward motion?
+
+[No, even through the first transfer](MOBILE_PAIR.md). A fixed opposite transverse sign reverses both the release and the push response while the charge readings still agree. Their ratio alone cannot certify inward motion. Separate source-dependent phases even allow cancellation with identical zero-source trajectories. The summable χ mismatch is on one advancing ray. A moving bound electron and sustained acceleration require independent evidence.
+
+## Stage 15C | Finite-window control
+
+* The peak argument gives a real projection. Charge transfer uses the imaginary projection. The divided formula requires nonzero Hermitian overlap.
+* The launch holds excess charge fixed by a source-dependent axial adjustment. Energy, inertia and spin are unconstrained. The transverse fraction may approach zero as the observation time increases.
+* Only the leading diagonal has the geometric amplitude bound. The whole-charge estimate is finite in time and does not bind the regulator energy. A fixed conversion cannot calibrate all trials. No electron value or continuum conclusion follows. [Proof and scope](TURNING_CLOUD.md).
+
+## Stage 15B | Nonlinear charge and the matched weak response
+
+* Keep the populated bath distinct from the earlier empty exterior. The three-layer obstruction requires a decaying wedge and nonzero axial matter everywhere. It allows a turning vector cloud. The pinned axial control does not establish electron behavior.
+* A signed excess center can include radiation. Its second difference uses a fixed spatial readout and native ticks. Source subtraction alone establishes no sign.
+* The amplitude reduction is analytic. The compiled time test starts from the coupled tangent rows. Increasing the measurement window requires extra clearance. The 34.29% value is a surface response and cannot yet calibrate the acceleration of a bound body. [Details](BODY_CALIBRATION.md).
+
+## Stage 15 · Independent mass calibration
+
+* The uniform and local phase preparations agree at zero source. The exact equal-charge cancellation and reversal controls vary the prior real amplitude. They need not have equal energy or describe stable particles.
+* The release test concerns conserved phase charge after two updates. A closed-surface result need not describe center-of-mass motion. The dispersion check concerns a separate counter-rotating branch.
+* The outer-wave ruler and mapping of current response to acceleration are conditional for the numerical comparison. The necessary slow share cannot be chosen to match 4. The result leaves the full pulse and stable-body calibration open. [Equations and scope](MASS_CALIBRATION.md).
 
 ## Route B · Trailing-energy review
 
@@ -317,7 +387,3 @@ No high or critical logical defect was found in the scoped theorem. The findings
 6. **Change the detector weights.** `meanPositive` requires a lit, nonnegative, one-sided aperture. A symmetric two-sided aperture can cancel the signed effect. `reversalCost` bounds the transverse residual required for a nonpositive reading relative to that finite reference bundle. This does not rule out such a residual.
 7. **Check rounding independently.** `rootBracket` and `coefficient` use rational bounds. The separate decimal diagnostic in `check_sign.py` evaluates the symmetric stiffness matrix directly. The coefficient is about +0.0297516165 with the required population response and −0.36908398 with population artificially fixed. The diagnostic is a check on the algebra and uses no simulated histories.
 8. **Audit proof integrity.** Run `python verify.py`. It builds all 125 proof modules and examines the compiled declarations, permitting only propext, Classical.choice and Quot.sound. Imported projects can emit pre-existing linter and module warnings.
-
-## Next proof target
-
-For the two-plane reference, bound the local sum of squared force factors and centered displacements over all time. Control their differences under a weak source, or use signed cancellation directly. Verify forward transmission independently.

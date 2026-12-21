@@ -2,11 +2,19 @@
 
 [Explore the research](https://emergentphysicslab.com/blog/lensing-part-2-does-the-rest-of-the-pulse-bend) · [Support the lab monthly](https://emergentphysicslab.com/sponsor)
 
+## Earlier results and reference material
+
 [Start with the five V1 theorems and the source map](LEANPOOL.md). G. D. Partin directed this work. AI assistants wrote the Lean proofs.
 
 **[Weak-source onset and the leading edge](WEAK_ONSET.md)** The weak-source signal is strictly inward at the second update across the full width at the tip cut. It grows linearly with source strength at that time. The leading region's contribution to any valid slower measurement is bounded in magnitude by 1/n. The sign of the trailing energy at late times remains open.
 
-**[V3 research checkpoint](V3.md)** `v3.0.0-research` freezes the proof through the trailing-energy test. The long-time direction remains open.
+**[Stage 15D | A push, a release and a phase control](MOBILE_PAIR.md)** The first charge transfer can reverse even when χ and matter move together. For fixed real transverse inputs the signed push and source responses share a factor that cancels in their ratio.
+
+**[Stage 15C | A turning cloud and a localized charge](TURNING_CLOUD.md)** For any fixed finite window the native equations allow unit-charge preparations with forced internal turning, more than 0.99 charge at the starting site and arbitrarily small weak-source acceleration response. Selecting a mobile electron remains open.
+
+**[Stage 15B | Following the charged core](BODY_CALIBRATION.md)** The matched broad probe retains its 34.29% weak response over protected finite intervals. A localized transverse core forces its surrounding field to turn. The exact charge-center acceleration law leaves the bound-electron value open.
+
+**[Stage 15 · Measuring gravity with matter](MASS_CALIBRATION.md)** The initial response of matter charge depends on its preparation, even at equal starting charge and zero current. Two candidate scales give different lensing comparisons. A stable-body calibration remains open.
 
 **[Route B · Global momentum and outgoing energy](GLOBAL_MOMENTUM.md)** The native pulse starts forward. For weak sources the forward energy stays strictly positive at every reachable forward cut through the tip at finite time. The signed transfer law retains exchange and returning energy. The long-time inward sign remains open.
 
@@ -76,7 +84,7 @@ For a finite patch of incoming Maxwell data the first illuminated diagonal arriv
 
 **The outer optical mode bends away from the positive point source at first order on the pinned rotating background.** This rules out an attractive weak lens for this particular optical prescription.
 
-[Proof plan](STAGES.md) · [Combined theorem](LightDeflection.lean) · [Adversarial review](RED_TEAM.md)
+[Results](STAGES.md) · [Combined theorem](LightDeflection.lean) · [Adversarial review](RED_TEAM.md)
 
 ## What was calculated
 
