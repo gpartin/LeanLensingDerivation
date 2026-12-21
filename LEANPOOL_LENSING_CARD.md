@@ -49,6 +49,11 @@ or the action-derived observer no-go. The LeanPool card explicitly records
 those differences. Do not cite the port's scalar identity as a theorem about
 the outgoing C19 ray.
 
+The port's six registered observer declarations have matching challenge
+statements in `LeanPool/C19LightDeflection/Challenge.lean`. This is LeanPool's
+exercise interface for the already ported statements; it adds no physical
+claim beyond the source proof boundary above.
+
 The accepted claim is that an inhabitant using the framework's chi-defined
 clock and spatial ruler recovers Einstein's coefficient. This is **not** a
 claim that the original unchanged outer-cone branch produces coefficient 4.
