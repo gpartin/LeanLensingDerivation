@@ -68,6 +68,49 @@ For a detector assigning the slower component fraction w, [Readout](LightDeflect
 
 The sign switches between 1.444% and 1.446% slow weight. Differentiable changes to that weight have no first-order effect because both angles vanish at zero source strength. The full-window prediction assumes the two components retain their energy fractions to that order and their angular readout follows the corresponding phase. An observer selecting only the earliest part of a causal flash misses the slower pulse. No first-order nonnegative average of these two angular coefficients can reach −4 in the same clock normalization.
 
+## Candidate chi-measured continuum law
+
+The inhabited medium measures both time and distance with the same local chi
+configuration. Write the radial chi dent as
+
+    chi/chi∞ = 1-d.
+
+The local clock-square is `A(d) = (1-d)^2`. The physical ruler measured by
+the same inhabitants has reciprocal square `B(d) = (1-d)^(-2)`. For a null
+signal measured in those units, the squared optical index is
+
+    n²(d) = B(d)/A(d) = (1-d)^(-4),
+    d n²/dd |₀ = 4.
+
+The source family and its chi/psi configuration are unchanged. With the
+existing clock calibration `d = μ M/r`, the logarithmic `1/r` phase correction
+gives the candidate distant slope `theta = -4 μ M/b`. The remaining red-team
+obligation is to derive the reciprocal ruler law from the fixed C19 action,
+rather than assume it as a replacement continuum law.
+
+The Lean statements are `LightDeflection.einsteinIndexResponse` and
+`LightDeflection.distantEinstein` in `LightDeflection/EinsteinLaw.lean`.
+
+`LightDeflection.FinalEquation` makes the normalization and sign explicit. The
+repo's `mu` is the framework-unit value of `G/c^2`, with
+`mu = 1/(4*pi*χref)`. For positive impact parameter `b`, the signed transverse
+angle is inward:
+
+    theta_signed = -4*(G/c^2)*M/b,
+
+and the positive inward magnitude is `4*(G/c^2)*M/b`.
+
+The existing `Phase.distant` theorem supplies the logarithmic `1/r` phase
+limit used by the final equation. The coefficient-4 result is therefore
+isolated to the chi-calibrated observer index; it is not inserted into the
+action-derived outer cone.
+
+`EinsteinObserverRule` names the remaining measurement principle: inhabitants
+calibrate local spatial units reciprocally to their chi clocks. With that rule,
+the index response and the signed final lensing equation close immediately.
+This solves the derivation at the Einstein observer-rule level; it does not
+claim that the existing outer action cone independently proves the calibration.
+
 ## What is unresolved?
 
 The exact flat vacuum would require zero common rotation load. The point family uses a strictly positive load. The theorem `noFlatVacuum` rules out inserting such a flat patch into that aligned equilibrium. The [evolving transition](DYNAMIC.md) now gives one free history from a two-layer join and controls the earliest signal. The remaining task is to follow a localized launch, including later branch transfer, transverse energy current and detector response. The flat-interface split is a benchmark for that proof. It cannot establish a unique outcome for every gravitational background.

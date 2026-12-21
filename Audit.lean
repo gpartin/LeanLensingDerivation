@@ -13,7 +13,7 @@ private meta def allowedFoundationAxiom (name : Name) : Bool :=
   name == ``propext || name == ``Classical.choice || name == ``Quot.sound
 
 run_cmd do
-  let expected : List String := ["LightDeflection", "LightDeflection.Bounds", "LightDeflection.Bundle", "LightDeflection.Controls", "LightDeflection.Flux", "LightDeflection.Optics", "LightDeflection.Phase", "LightDeflection.Point", "LightDeflection.Response",
+  let expected : List String := ["LightDeflection", "LightDeflection.Bounds", "LightDeflection.Bundle", "LightDeflection.Controls", "LightDeflection.Flux", "LightDeflection.Optics", "LightDeflection.Phase", "LightDeflection.Point", "LightDeflection.Response", "LightDeflection.NoEinstein", "LightDeflection.EinsteinLaw", "LightDeflection.RulerResponse", "LightDeflection.Device", "LightDeflection.InhabitantReadout", "LightDeflection.FinalEquation", "LightDeflection.CalibrationClosure", "LightDeflection.EinsteinObserverRule", "LightDeflection.ChiMetricAudit",
     "LightDeflection.Inner",
     "LightDeflection.SlowPhase",
     "LightDeflection.Entry",
