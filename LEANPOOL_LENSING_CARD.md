@@ -1,6 +1,7 @@
 # LeanLensingDerivation — chi-calibrated Einstein lensing
 
-Status: **prepared for LeanPool review; not submitted**.
+Status: **source proof and LeanPool port have different scopes**. The LeanPool
+update is [PR #1472](https://github.com/LeanPool/lean-pool/pull/1472).
 
 ## Proposed project card
 
@@ -39,7 +40,14 @@ The sign convention is explicit: negative means deflection toward the source.
 - `LightDeflection.revisedFrameworkEinsteinLensing` packages the observer
   response and the final lensing equation as one closure theorem.
 
-## Claim boundary
+## Claim boundary and port parity
+
+The LeanPool `ObserverLensing` port proves a specified chi calibration
+model's local index response and a candidate scalar deflection identity. It
+does not port this repository's `finalSignedEquation` distant angle theorem
+or the action-derived observer no-go. The LeanPool card explicitly records
+those differences. Do not cite the port's scalar identity as a theorem about
+the outgoing C19 ray.
 
 The accepted claim is that an inhabitant using the framework's chi-defined
 clock and spatial ruler recovers Einstein's coefficient. This is **not** a
@@ -51,8 +59,8 @@ No detector, cube-counting procedure, numerical universe simulation, or
 independent matter sector is used in the coefficient proof. The CMB/psi
 background remains upstream in the native chi evolution and its assumptions.
 
-The card does not claim a finite localized pulse propagation theorem, a full
-outgoing detector limit, or an observational fit to data.
+The source card does not claim a finite localized pulse propagation theorem, a
+full outgoing detector limit, or an observational fit to data.
 
 ## Verification
 
@@ -76,7 +84,7 @@ known parallel Mathlib cache race in this workspace.
 
 ## Review notes
 
-The older `LEANPOOL.md` in this repository describes the prior five-result
-pulse/energy handoff. It is retained unchanged. This file is the new optical
-observer card and should be reviewed as a separate proposal. No LeanPool
-submission or external write has been made.
+The older `LEANPOOL.md` describes the prior five-result pulse/energy handoff.
+The optical source theorem and the narrower LeanPool port must be reviewed
+separately until their statements and assumptions are matched by a compiled
+port.
