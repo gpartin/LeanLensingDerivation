@@ -1,0 +1,14 @@
+# Where sustained motion has already been proved
+
+19 December 2026 · Source review
+
+A periodic example exists. Keep the original Metric research checkout in proof discovery even though it is outside the registered C19 main trees. The archive is the local work/LeanMetricDerivation checkout at `50ac8321348909bf406e0540e7e38e6355767a3f`, Lean 4.35.0-rc2. The restructured LeanMetricDerivation at `78c2e905633ab54fa332d88a42b35d6fb9e3e9d6` has the optical metric, without these travel modules.
+
+* LeanMetric/PeriodicProfile.lean, Profile.Box.translate. On a 9 × 3 × 3 periodic lattice the 477 rows imply indefinite translation by one site every 53 updates with a common matter phase. The co-moving matter maximum and χ minimum coincide. The archived Lean audit covers the implication. The existence certificate also requires the analytic argument in travel/PROOF.md and the external integer checks.
+* Rechecked from that archive using `python -B -S travel/verify.py --inverse .lake/final-profile.bin` and `python -B -S travel/test_verify.py -v`. ROOT_CERTIFICATE_PASS and four tests passed. The signed transport per cut in one circuit is strictly between 190.32 and 190.33. No trajectory simulation. The archived audit was inspected, not rebuilt.
+* LeanMetric/CutBalance.lean, noOffset and transport. Summability for an isolated translated profile removes a constant circulating current. The certified periodic example has a charge minus block flow between 7.6379 and 7.6380 on every offset. Its field repeats outside the box. This excludes simply treating that example as an isolated solution. The experiment has a populated exterior, so the vacuum summability proof would need to be adapted to excess over the matched background.
+* LeanMetric/Travel.lean, finiteWitness and carriesCharge. Reuse the simultaneous two-layer shift test for both fields wherever the required symmetry holds. LeanMetric/QuietBoxes.lean, quietLimit requires witnesses for arbitrarily large finite regions with uniform bounds. The finite example does not provide them.
+* LeanDirac/CompleteFreeDirac.lean, lfm_canonical_spectral_positive_c19_flux_is_dirac_current identifies a free spectral current under its frequency and mass-shell assumptions. It does not identify the periodic nonlinear example as an electron.
+* [PushMotion.freeSpeed](LightDeflection/PushMotion.lean) and [PushSlope.mobile](LightDeflection/PushSlope.lean) establish a nonzero initial center shift for suitable pushes in the actual populated probe. [CorePassage](CORE_PASSAGE.md) tests whether a substantial amount crosses a gap after transients.
+
+The remaining matter question is sustained localized charge and χ motion on the populated control with the same preparation used for the weak gravitational response. A periodic traveling example at one selected speed does not fix that calibration or decide the deflection coefficient. No dependencies.

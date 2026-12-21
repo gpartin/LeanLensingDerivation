@@ -62,6 +62,11 @@ background remains upstream in the native chi evolution and its assumptions.
 The source card does not claim a finite localized pulse propagation theorem, a
 full outgoing detector limit, or an observational fit to data.
 
+The local main research merged after this port adds exact finite Maxwell-pulse
+readings, a late-window criterion and signed response tests. Those results are
+not in PR #1472. They do not discharge the full outgoing-angle or coefficient
+obligations for the evolved pulse. See `LENSING.md` for the current boundary.
+
 ## Verification
 
 The managed C19Workspace environment builds the default `LightDeflection`

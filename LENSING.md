@@ -1,5 +1,24 @@
 # Gravitational lensing when Maxwell light enters the background
 
+## Status after merging the finite-pulse research
+
+The chi-calibrated observer model below has first-order index response 4 and a
+signed scalar phase limit of `-4*(G/c^2)*M/b`. The native Maxwell pulse has a
+different, still open obligation: show that the same prepared, freely evolved
+signal has positive incoming and outgoing crossings, a stable late four-plane
+turn under physical refinement, and that its clock-normalized turn tends to
+that value. The exact finite-record identities and late-window criterion are
+in [FLIGHT_AUDIT.md](FLIGHT_AUDIT.md); the signed response threshold is in
+[SIGNED_COEFFICIENT.md](SIGNED_COEFFICIENT.md). Neither criterion establishes
+its hypothesis for the evolved pulse. The fixed two-site launch also fails to
+sample one continuous Maxwell waveform under refinement
+([REFINED_FLIGHT.md](REFINED_FLIGHT.md)).
+
+The next proof must use a specified Maxwell-consistent pulse family and derive
+its late signed crossing response from the unchanged action. The reciprocal
+chi ruler in the observer model must be connected to that pulse's operational
+distance measurement; the current native results do not provide that bridge.
+
 **The two optical modes bend in opposite directions.** In the lossless, flat, normal-entry calculation, an observer collecting both transmitted components over the entire flash sees an inward energy-weighted mean. An observer finishing before the slower pulse arrives can record only the outward component. These are predictions of a specified optical measurement. The complete native crossing of a gravitational background is open.
 
 [Formal result](LightDeflection/Lensing.lean) · [Stages](STAGES.md) · [Red team](RED_TEAM.md)
