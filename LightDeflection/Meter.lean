@@ -17,8 +17,8 @@ def contrast (a : Launch) (e : ℝ) (A : Patch) (c : ℤ) (s : ℝ)
   window (packet a e A c s) D N k axis - window (packet a e ∅ c s) D N k axis
 
 theorem quiet {q : History} {n : ℕ} {j : CubicSite}
-    (h : axial (q (n+1)) j) (i : CubicSite) : feed q n 0 i j = 0 := by
-  simp [feed,pullC,pullP,axialArea h,h.1,adj,dotR]
+    (h : axial (q (n + 1)) j) (i : CubicSite) : feed q n 0 i j = 0 := by
+  simp [feed,pullC,pullP,axialArea h,h.1,adj_formula,dotR]
 
 theorem darkReading (a : Launch) (e : ℝ) (c : ℤ) (s : ℝ)
     (n : ℕ) (i : CubicSite) (axis : C19Neighbor → ℝ) :

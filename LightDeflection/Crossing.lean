@@ -31,16 +31,18 @@ theorem localLap {x y : CubicSite → C3} {i : CubicSite}
     (hi : x i = y i) (hn : ∀ d, x (nb i d) = y (nb i d)) :
     lap x i = lap y i := by
   funext k
-  unfold lap scalarC19Laplacian
-  exact Finset.sum_congr rfl fun d _ => by simp only [hi,show x (infiniteGeometry.neighbor i d) = _ from hn d]
+  unfold lap Stage1.InfiniteDynamics.lap scalarC19Laplacian
+  exact Finset.sum_congr rfl fun d _ => by
+      simp only [hi,show x (infiniteGeometry.neighbor i d) = _ from hn d]
 
 theorem locality {a b x y : Q} {i : CubicSite} (h : ℝ) (old : same a b i)
     (now : same x y i) (around : ∀ d, same x y (nb i d)) :
     same (advance h a x) (advance h b y) i := by
-  have w {j} (e : same x y j) : W x j = W y j := by rw [W,W,e.1,e.2]
+  have w {j} (e : same x y j) : W x j = W y j := by rw [W, Stage1.InfiniteDynamics.W,W,
+    Stage1.InfiniteDynamics.W,e.1,e.2]
   have hw := localLap (w now) (fun d => w (around d))
   have hc := localLap now.2 (fun d => (around d).2)
-  simp only [same,advance,hw,hc,old.1,old.2,now.1,now.2,and_self]
+  simp only [same,advance_formula,hw,hc,old.1,old.2,now.1,now.2,and_self]
 
 def join (cut : ℤ) (a b : Q) : Q :=
   ⟨fun i => if depth i ≤ cut then a.psi i else b.psi i,
@@ -58,8 +60,8 @@ theorem cone {cut : ℤ} {a b : ℕ → Q}
       (depth j ≤ cut-2*((m-1:ℕ):ℤ) → same (cross cut a b m) (a m) j) ∧
       (cut+2*((m-1:ℕ):ℤ) < depth j → same (cross cut a b m) (b m) j) := by
     induction m using Nat.twoStepInduction generalizing j with
-    | zero => simp [cross,evolve,same,join]; grind
-    | one => simp [cross,evolve,same,join]; grind
+    | zero => simp [cross,Stage1.InfiniteDynamics.evolve,same,join]; grind
+    | one => simp [cross,Stage1.InfiniteDynamics.evolve,same,join]; grind
     | more t h0 h1 =>
       have hc : Stage1.FreelyEvolves Wave.tick (cross cut a b) := free _ _ _
       rw [forced hc,forced ha,forced hb]

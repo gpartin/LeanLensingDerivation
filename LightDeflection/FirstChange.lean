@@ -8,7 +8,7 @@ variable {q r : History} {j i : CubicSite} {s : ℝ} {u : ℂ}
 
 private theorem silentPair {x y : Q} (a : axial x i) (l : CubicSite) :
     linkPair x y l i = 0 ∧ linkPair y x i l = 0 := by
-  simp [linkPair,pullC,pullP,adj,axialArea a,a.1,a.2.2.1,dotR]
+  simp [linkPair,pullC,pullP,adj_formula,axialArea a,a.1,a.2.2.1,dotR]
 
 private theorem unchangedPair {x y z w : Q} (a : axial x i)
     (b : same x z i) (c : same y w i)
@@ -18,10 +18,10 @@ private theorem unchangedPair {x y z w : Q} (a : axial x i)
     pump x y i = pump z w i := by
   have az := toAxial (x:=z) (y:=x) ⟨b.1.symm,b.2.symm⟩ a
   have left (v) : linkPair x y i (nb i v) = linkPair z w i (nb i v) := by
-    simp only [linkPair,pullC,pullP,W,b.1,b.2,c.1,c.2,(d v).1,(d v).2]
+    simp only [linkPair,pullC,pullP,W, Stage1.InfiniteDynamics.W,b.1,b.2,c.1,c.2,(d v).1,(d v).2]
   have right (v) : linkPair y x (nb i v) i = linkPair w z (nb i v) i := by
     have z0 : z.psi (nb i v) 0 = 0 := by rw [← (d v).1,f]
-    simp [linkPair,pullC,W,f,z0,e,c.1,c.2,(d v).2,dotR]
+    simp [linkPair,pullC,W, Stage1.InfiniteDynamics.W,f,z0,e,c.1,c.2,(d v).2,dotR]
   rw [← driftChanges,← driftChanges,driftEq,driftEq]
   have p : polarization x y i = polarization z w i := by
     simp only [polarization,left,fun l => (silentPair (y:=y) a l).1,

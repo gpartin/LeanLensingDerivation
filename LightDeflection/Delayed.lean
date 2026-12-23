@@ -28,14 +28,15 @@ theorem MatchedFront.two (h : MatchedFront q r j) (i : CubicSite) (hi : depth j 
 theorem MatchedFront.area (h : MatchedFront q r j) : W (q 2) = W (r 2) := by
   funext i
   by_cases hi : depth j < depth i
-  · rw [W,W,(h.two i hi).1,(h.two i hi).2]
+  · rw [W, Stage1.InfiniteDynamics.W,W, Stage1.InfiniteDynamics.W,(h.two i hi).1,(h.two i hi).2]
   · funext k
-    fin_cases k <;> simp [W,wedge,h.emptyQ i (le_of_not_gt hi),h.emptyR i (le_of_not_gt hi)]
+    fin_cases k <;> simp [wedge,h.emptyQ i (le_of_not_gt hi),
+      h.emptyR i (le_of_not_gt hi)]
 
 theorem MatchedFront.matter (h : MatchedFront q r j) (i : CubicSite) (hi : depth j < depth i) :
     (q 3).psi i = (r 3).psi i := by
   rw [forced h.freeQ 1,forced h.freeR 1]
-  simp only [advance,h.area,(h.two i hi).1,(h.two i hi).2,(h.now i (by omega)).1]
+  simp only [advance_formula,h.area,(h.two i hi).1,(h.two i hi).2,(h.now i (by omega)).1]
 
 theorem MatchedFront.three (h : MatchedFront q r j) (i : CubicSite) (hi : depth j+2 < depth i) :
     same (q 3) (r 3) i := by
@@ -49,10 +50,12 @@ theorem MatchedFront.three (h : MatchedFront q r j) (i : CubicSite) (hi : depth 
 
 private theorem vacant {s : ℝ} {u : ℂ} (h : Starting q j s u) (i : CubicSite)
     (a : (q 0).psi i = 0) (b : (q 1).psi i = 0) : (q 2).psi i = 0 := by
-  have l : lap (0 : CubicSite → C3) i = 0 := by funext k; simp [lap,scalarC19Laplacian]
+  have l : lap (0 : CubicSite → C3) i = 0 := by funext k; simp [Stage1.InfiniteDynamics.lap,
+    scalarC19Laplacian]
   rw [forced h.free 0]
   funext k
-  fin_cases k <;> simp [advance,advanceRow,a,b,kickP,c3Add,c3ScaleReal,h.flat,l,adj]
+  fin_cases k <;> simp [advance_formula,advanceRow_formula,a,b,kickP_formula,c3Add,c3ScaleReal,
+    h.flat,l,adj_formula]
 
 theorem rearDelay (a : Launch) (e : ℝ) (j : CubicSite) (s : ℝ) :
     MatchedFront (along a e j s) (against a e j s) j := by
@@ -67,18 +70,22 @@ theorem rearDelay (a : Launch) (e : ℝ) (j : CubicSite) (s : ℝ) :
     rw [eq]
   refine ⟨x.free,y.free,?_,?_,?_,?_⟩
   · intro i hi
-    simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,evolve,not_le.mpr hi]
+    simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,
+      Stage1.InfiniteDynamics.evolve,not_le.mpr hi]
   · intro i hi
     have ne : i ≠ back j := fun h => by rw [h,retreat] at hi; omega
     by_cases hit : i = j
     · subst i
-      simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,source,evolve,
+      simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,source,
+        Stage1.InfiniteDynamics.evolve,
         truncateWave,prepared,tandem,head]
-    · simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,source,evolve,
+    · simp [along,runHead,packet,against,oppositeRun,releaseWave,same,cross,join,source,
+      Stage1.InfiniteDynamics.evolve,
         truncateWave,prepared,tandem,ne,hit]
   · intro i hi
-    apply vacant x <;> simp [packet,cross,evolve,join,source,prepared,hi]
+    apply vacant x <;> simp [packet,cross,Stage1.InfiniteDynamics.evolve,join,source,prepared,hi]
   · intro i hi
-    apply vacant y <;> simp [against,oppositeRun,releaseWave,cross,evolve,join,truncateWave,hi]
+    apply vacant y <;> simp [against,oppositeRun,releaseWave,cross,Stage1.InfiniteDynamics.evolve,
+      join,truncateWave,hi]
 
 end LightDeflection.Dynamic

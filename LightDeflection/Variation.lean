@@ -43,18 +43,32 @@ theorem orbitSmooth (n : ℕ) : regular (fun s => history s n) := by
 theorem areaSmooth {x : ℝ → Q} (h : regular x) (i : CubicSite) (k : Fin 3) :
     DifferentiableAt ℝ (fun s => W (x s) i k) 0 := by
   obtain ⟨a,b⟩ := h
-  fin_cases k <;> simp [W,wedge] <;> fun_prop
+  fin_cases k
+  · simp only [wedge, Fin.zero_eta, Fin.isValue]
+    fun_prop
+  · simp only [wedge, Fin.mk_one, Fin.isValue]
+    fun_prop
+  · simp only [wedge, Fin.reduceFinMk, Fin.isValue]
+    fun_prop
 
 theorem adjSmooth {x y : ℝ → C3}
     (a : ∀ k, DifferentiableAt ℝ (fun s => x s k) 0)
     (b : ∀ k, DifferentiableAt ℝ (fun s => y s k) 0) (k : Fin 3) :
     DifferentiableAt ℝ (fun s => adj (x s) (y s) k) 0 := by
-  fin_cases k <;> simp [adj] <;> fun_prop
+  fin_cases k
+  · simp only [adj_formula, Fin.isValue, RCLike.star_def, neg_mul, Fin.zero_eta,
+    Matrix.cons_val_zero]
+    fun_prop
+  · simp only [adj_formula, Fin.isValue, RCLike.star_def, neg_mul, Fin.mk_one, Matrix.cons_val_one,
+      Matrix.cons_val_zero]
+    fun_prop
+  · simp only [adj_formula, Fin.isValue, RCLike.star_def, neg_mul, Fin.reduceFinMk, Matrix.cons_val]
+    fun_prop
 
 theorem lapSmooth {x : ℝ → CubicSite → C3}
     (a : ∀ i k, DifferentiableAt ℝ (fun s => x s i k) 0) (i : CubicSite) (k : Fin 3) :
     DifferentiableAt ℝ (fun s => lap (x s) i k) 0 := by
-  unfold lap scalarC19Laplacian
+  unfold lap Stage1.InfiniteDynamics.lap scalarC19Laplacian
   fun_prop
 
 theorem densitySmooth {x : ℝ → C3}
@@ -75,10 +89,10 @@ theorem nextSmooth {x y : ℝ → Q} (h : regular x) (g : regular y) :
     have c := densitySmooth (x:=fun s => (y s).chi i) (bc i)
     have p := densitySmooth (x:=fun s => (y s).psi i) (bp i)
   · have z := adjSmooth (x:=fun s => (y s).psi i) (y:=fun s => lap (W (y s)) i) (bp i) (w i) k
-    simp only [advance,advanceRow,kickC,c3Add,c3ScaleReal]
+    simp only [advance_formula,advanceRow_formula,kickC_formula,c3Add,c3ScaleReal]
     fun_prop
   · have z := adjSmooth (x:=fun s => (y s).chi i) (y:=fun s => lap (W (y s)) i) (bc i) (w i) k
-    simp only [advance,advanceRow,kickP,c3Add,c3ScaleReal]
+    simp only [advance_formula,advanceRow_formula,kickP_formula,c3Add,c3ScaleReal]
     fun_prop
 
 theorem packetSmooth (a : Launch) (e : ℝ) (A : Patch) (c : ℤ) (n : ℕ) :

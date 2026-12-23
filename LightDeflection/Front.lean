@@ -20,7 +20,7 @@ theorem Live.area {x : Q} {i : CubicSite} (h : Live x i) :
     mul_le_mul_of_nonneg_right h.small (norm_nonneg (x.psi i 0)),norm_nonneg (x.psi i 0)]
 
 theorem transfer {q b : ℕ → Q} {n : ℕ} {i : CubicSite}
-    (hb : Bath b) (t : Arrival q b n i) (h : Live (q (n+1)) (back i)) :
+    (hb : Bath b) (t : Arrival q b n i) (h : Live (q (n + 1)) (back i)) :
     Live (q (n+2)) i ∧ size (q (n+2)) i ≤ (1/20)*size (q (n+1)) (back i) := by
   have r := hb.radius (n+1) i
   have rn : (b (n+1)).chi i 2 ≠ 0 := norm_pos_iff.mp (by linarith [r.1])
@@ -38,7 +38,7 @@ theorem transfer {q b : ℕ → Q} {n : ℕ} {i : CubicSite}
     rw [t.chi,zero] at u
     have c : (q (n+1)).chi (back i) 0 = 0 := by simpa [gainNe] using u
     have p := h.signal.resolve_left (not_not.mpr c)
-    simp [W,wedge,c,h.reg,p] at zero
+    simp [wedge,c,h.reg,p] at zero
   · intro he
     rw [he,zero_sub,norm_neg] at d
     linarith [r'.1]
@@ -46,11 +46,13 @@ theorem transfer {q b : ℕ → Q} {n : ℕ} {i : CubicSite}
   · rw [t.matter]
     exact (hb.bound _ _).le
   · rw [size,t.chi,t.psi,norm_mul,gainNorm,norm_div,norm_mul,norm_mul,norm_neg,gainNorm,norm_star]
-    refine le_trans (add_le_add_left (mul_le_mul_of_nonneg_left (norm_add_le _ _) (by norm_num)) _) ?_
+    refine le_trans (add_le_add_left
+        (mul_le_mul_of_nonneg_left (norm_add_le _ _) (by norm_num)) _) ?_
     rw [norm_div,norm_mul,norm_star]
     norm_num
     have ha := h.area
-    have pw := mul_le_mul_of_nonneg_right (hb.bound (n+1) i).le (norm_nonneg (W (q (n+1)) (back i) 1))
+    have pw := mul_le_mul_of_nonneg_right (hb.bound (n+1) i).le
+        (norm_nonneg (W (q (n+1)) (back i) 1))
     have rw' := mul_le_mul_of_nonneg_right r.2.le (norm_nonneg (W (q (n+1)) (back i) 1))
     unfold size at *
     linarith only [ha,pw,rw',norm_nonneg ((q (n+1)).chi (back i) 0),
@@ -67,14 +69,15 @@ theorem seed (a : Launch) (e : ℝ) (cut : ℤ) (b : ℕ → Q) (i : CubicSite)
   have hb : |a.bias| ≤ 19 := by nlinarith [sq_abs a.bias,a.radius,sq_nonneg a.amp]
   have hp : (beam a e 1).psi i 0 = 0 := rfl
   have hp' : (beam a e 1).psi i 2 = 0 := rfl
-  have eq : same (cross cut (beam a e) b 1) (beam a e 1) i := by simp [same,cross,evolve,join,hi]
+  have eq : same (cross cut (beam a e) b 1) (beam a e 1) i := by simp [same,cross,
+    Stage1.InfiniteDynamics.evolve,join,hi]
   refine ⟨⟨Or.inl ?_,?_,?_,?_⟩,?_,?_⟩
   · rwa [eq.2]
   · simp [eq.2,r,a.offset]
   · simpa [eq.2,r] using hb
   · simp [eq.1,hp']
   · simp [size,eq.1,eq.2,en,hp]
-  · rwa [W,eq.1,eq.2]
+  · rwa [W, Stage1.InfiniteDynamics.W,eq.1,eq.2]
 
 theorem front (a : Launch) (e : ℝ) (cut : ℤ) {b : ℕ → Q} (hb : Bath b)
     (n : ℕ) (i : CubicSite) (hi : depth i = cut+2*(n:ℤ)) :

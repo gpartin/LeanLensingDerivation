@@ -43,8 +43,9 @@ theorem carrierPair (a : Launch) (e : ℝ) (i l : CubicSite) :
 theorem preservePair (q : History) (j : CubicSite) (s : ℝ) :
     halfLink (releaseWave q (tandem j) (depth j) s) 0 j 14 = initialPair q j (back j) := by
   have h : depth (back j) ≤ depth j := by rw [retreat]; omega
-  rw [halfLink,show c19Weight 14 = 1 by norm_num [c19Weight],one_mul]
-  simp [initialPair,← show back j = nb j 14 by rfl,releaseWave,cross,evolve,join,h,
+  rw [halfLink,show c19Weight 14 = 1 by norm_num [c19Weight, LeanDirac.c19Weight],one_mul]
+  simp [initialPair,← show back j = nb j 14 by rfl,releaseWave,cross,
+    Stage1.InfiniteDynamics.evolve,join,h,
     truncateWave,tandem]
 
 theorem invertedPair (q : History) (c : ℤ) (i l : CubicSite) :

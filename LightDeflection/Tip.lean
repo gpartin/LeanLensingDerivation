@@ -32,7 +32,7 @@ private theorem copySeed {x y : Q} {i : CubicSite} {r : ℝ}
     exact u.le
 
 theorem spot (hb : Bath (Stage2.history s)) (n : ℕ) (i : CubicSite)
-    (hi : depth i = c+2*(n:ℤ)) (lit : (back^[n]) i ∈ A) :
+    (hi : depth i = c + 2 * (n : ℤ)) (lit : (back^[n]) i ∈ A) :
     Live (packet a e A c s (n+1)) i ∧
     size (packet a e A c s (n+1)) i ≤ (1/20:ℝ)^n*|a.amp| := by
   induction n generalizing i with
@@ -41,7 +41,7 @@ theorem spot (hb : Bath (Stage2.history s)) (n : ℕ) (i : CubicSite)
     have l : i ∈ A := lit
     obtain ⟨live,u,_⟩ := seed a e c (Stage2.history s) i hc
     have t : same (packet a e A c s 1) (run a e c (Stage2.history s) 1) i := by
-      simp [same,packet,cross,run,source,evolve,join,hc,prepared,l]
+      simp [same,packet,cross,run,source,Stage1.InfiniteDynamics.evolve,join,hc,prepared,l]
       rfl
     rw [pow_zero,one_mul]
     exact copySeed t live u
@@ -54,12 +54,12 @@ theorem spot (hb : Bath (Stage2.history s)) (n : ℕ) (i : CubicSite)
     exact mul_le_mul_of_nonneg_left sm (by norm_num)
 
 theorem oldAxial (hb : Bath (Stage2.history s)) (n : ℕ) (i : CubicSite)
-    (hi : depth i = c+2*((n:ℤ)+1)) :
+    (hi : depth i = c + 2 * ((n : ℤ) + 1)) :
     axial (packet a e A c s n) i := by
   cases n with
   | zero =>
     have h : ¬ depth i ≤ c := by omega
-    simpa [axial,packet,cross,evolve,join,h] using gravityAxial s 0 i
+    simpa [axial,packet,cross,Stage1.InfiniteDynamics.evolve,join,h] using gravityAxial s 0 i
   | succ n => exact packetCone a e A c hb n i (by omega)
 
 end LightDeflection.Dynamic

@@ -18,3 +18,8 @@ rev = "baecb6ed73140d018e817291b609d29e85c48594"
 name = "LeanMaxwellDerivation"
 git = "https://github.com/gpartin/LeanMaxwellDerivation.git"
 rev = "8ba1c40fa36fa88d01a8c658680f2f33d920c64f"
+
+[[require]]
+name = "C19Core"
+git = "https://github.com/gpartin/C19Core.git"
+rev = "49a92eebe11889fa9c152906d7bf5aa3e10b93ff"

@@ -65,11 +65,11 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/C19Core.git",
-      "rev": "256162ba4119650411258c4776638458ad21a481",
-      "inputRev": "256162ba4119650411258c4776638458ad21a481",
+      "rev": "49a92eebe11889fa9c152906d7bf5aa3e10b93ff",
+      "inputRev": "49a92eebe11889fa9c152906d7bf5aa3e10b93ff",
       "subDir": null,
       "scope": "",
-      "inherited": true,
+      "inherited": false,
       "name": "C19Core",
       "manifestFile": "lake-manifest.json",
       "configFile": "lakefile.toml"

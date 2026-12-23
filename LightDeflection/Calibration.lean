@@ -26,11 +26,11 @@ theorem planeFeed (a : Launch) (e : ℝ) (n : ℕ) (i j : CubicSite) :
     feed (beam a e) n 0 i j = 2*a.amp^2*Real.sin (Wave.phaseStep direction e)*
       Real.sin (waveAngle e (n+1) i - waveAngle e (n+1) j) := by
   have w : W (beam a e (n+1)) j = 0 := by
-    funext k; fin_cases k <;> simp [W,wedge,beam,Wave.history,c3Zero]
+    funext k; fin_cases k <;> simp [wedge,beam,Wave.history,c3Zero]
   have z : feed (beam a e) n 0 i j =
       dotR ((beam a e (n+1)).chi j 0) ((beam a e (n+2)).chi i 0) -
       dotR ((beam a e (n+1)).chi j 0) ((beam a e n).chi i 0) := by
-    simp [feed,pullC,pullP,w,adj,dc,dotR,mul_sub]
+    simp [feed,pullC,pullP,w,adj_formula,dc,dotR,mul_sub]
   have eq (m : ℕ) (p : CubicSite) : (beam a e m).chi p 0 =
       Wave.carrier (mode a) (waveAngle e m p) 0 := rfl
   have t : waveAngle e (n+1) j - waveAngle e (n+2) i =

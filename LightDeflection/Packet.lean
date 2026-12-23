@@ -62,22 +62,22 @@ theorem compact (a : Launch) (e : ℝ) (A : Patch) (c : ℤ) (s : ℝ)
     same (x n) (y n) i ∧ same (x (n+1)) (y (n+1)) i := by
   apply footprint (launched _ _ _ _ _) (launched _ _ _ _ _) _ n i h
   intro j hj
-  simp [same,packet,cross,join,source,evolve,prepared,hj]
+  simp [same,packet,cross,join,source,Stage1.InfiniteDynamics.evolve,prepared,hj]
 
 theorem axialStep {x y : Q} (hx : ∀ i, axial x i) (hy : ∀ i, axial y i)
     (i : CubicSite) : axial (advance Wave.tick x y) i := by
   have hz : W y = 0 := funext fun j => axialArea (hy j)
   have dz : lap (0 : CubicSite → C3) i = 0 := by
     funext k
-    simp [lap,scalarC19Laplacian]
+    simp [Stage1.InfiniteDynamics.lap,scalarC19Laplacian]
   have u : lap y.chi i 0 = 0 := by
-    simp [lap,scalarC19Laplacian,fun j => (hy j).1]
+    simp [Stage1.InfiniteDynamics.lap,scalarC19Laplacian,fun j => (hy j).1]
   have v : lap y.chi i 1 = 0 := by
-    simp [lap,scalarC19Laplacian,fun j => (hy j).2.1]
+    simp [Stage1.InfiniteDynamics.lap,scalarC19Laplacian,fun j => (hy j).2.1]
   obtain ⟨a,b,c,d⟩ := hx i
   obtain ⟨f,g,h,k⟩ := hy i
-  simp [axial,advance,advanceRow,kickC,kickP,c3Add,c3ScaleReal,adj,
-    hz,dz,a,b,c,d,f,g,h,k,u,v]
+  simp [axial,advance_formula,advanceRow_formula,kickC_formula,kickP_formula,c3Add,c3ScaleReal,
+    adj_formula, hz,dz,a,b,c,d,f,g,h,k,u,v]
 
 theorem dark (a : Launch) (e : ℝ) (c : ℤ) (s : ℝ) (n : ℕ) :
     ∀ i, axial (packet a e ∅ c s n) i := by
@@ -85,8 +85,9 @@ theorem dark (a : Launch) (e : ℝ) (c : ℤ) (s : ℝ) (n : ℕ) :
   | zero | one =>
     intro i
     by_cases hi : depth i ≤ c
-    · simp [axial,packet,cross,join,source,evolve,prepared,vacuum,hi]
-    · simpa [packet,cross,join,source,evolve,hi,axial] using gravityAxial s _ i
+    · simp [axial,packet,cross,join,source,Stage1.InfiniteDynamics.evolve,prepared,vacuum,hi]
+    · simpa [packet,cross,join,source,Stage1.InfiniteDynamics.evolve,hi,
+      axial] using gravityAxial s _ i
   | more n h0 h1 =>
     rw [forced (launched a e ∅ c s) n]
     exact axialStep h0 h1

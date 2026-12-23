@@ -12,22 +12,25 @@ def nextValue (a b : ℝ) := 2*b-a-b^3/361
 
 theorem oscillatorArea (p : CubicSite) (a : ℝ) : W (oscillator p a) = 0 := by
   funext i k
-  fin_cases k <;> simp [W,wedge,oscillator]
+  fin_cases k <;> simp [wedge,oscillator]
 
 theorem scalarStep (p : CubicSite) (a b : ℝ) :
     advance Wave.tick (oscillator p a) (oscillator p b) = oscillator p (nextValue a b) := by
   have zero (i : CubicSite) : lap (0 : CubicSite → C3) i = 0 := by
-    funext k; simp [lap,scalarC19Laplacian]
+    funext k; simp [Stage1.InfiniteDynamics.lap,scalarC19Laplacian]
   have spring (i) : lap (oscillator p b).chi i = 0 := zero i
+  rw [advance_formula]
   apply congrArg₂ (fun x y => (⟨x,y⟩ : Q)) <;> funext i k
   · simp only [oscillatorArea,zero]
     by_cases h : i = p
     · subst i
-      fin_cases k <;> simp [advanceRow,oscillator,kickP,c3Add,c3ScaleReal,adj,density,
+      fin_cases k <;> simp [advanceRow_formula,oscillator,kickP_formula,c3Add,c3ScaleReal,
+        adj_formula,density,
         Fin.sum_univ_three,Wave.tick,ApprovedLight.step,nextValue,Complex.normSq_apply]; ring
-    · fin_cases k <;> simp [advanceRow,oscillator,kickP,c3Add,c3ScaleReal,adj,h]
+    · fin_cases k <;> simp [advanceRow_formula,oscillator,kickP_formula,c3Add,c3ScaleReal,
+      adj_formula,h]
   · simp only [oscillatorArea,zero,spring]
-    fin_cases k <;> simp [oscillator,advanceRow,kickC,c3Add,c3ScaleReal,adj]
+    fin_cases k <;> simp [oscillator,advanceRow_formula,kickC_formula,c3Add,c3ScaleReal,adj_formula]
 
 theorem amplitudes : ∃ a b : ℝ, 0 < a ∧ b < -a ∧ nextValue a a = b ∧
     nextValue a b = a ∧ nextValue b a = a := by

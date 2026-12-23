@@ -34,7 +34,7 @@ theorem reachable {i j : CubicSite} (depthEq : depth i = depth j+3)
 
 theorem restOfPlane (a : Launch) (e : ℝ) {A : Patch} {j : CubicSite} (h : isolated A j)
     {s : ℝ} (hb : Bath (Stage2.history s)) (i : CubicSite)
-    (hi : depth i = depth j+3) (outside : i ∉ screen j)
+    (hi : depth i = depth j + 3) (outside : i ∉ screen j)
     (axis : C19Neighbor → ℝ) :
     contrast a e A (depth j) s {i} 2 0 axis = 0 := by
   let q := packet a e A (depth j) s
@@ -54,7 +54,7 @@ theorem restOfPlane (a : Launch) (e : ℝ) {A : Patch} {j : CubicSite} (h : isol
         (hb.axis 1 (nb i d))
       rw [current,quiet (q:=q) (n:=0) m,quiet (q:=q) (n:=0) l]; ring
     · rw [current,quiet (q:=q) (n:=1) now]
-      simp [feed,pullC,pullP,adj,W,wedge,(no d).1,(no d).2,dotR]
+      simp [feed,pullC,pullP,adj_formula,wedge,(no d).1,(no d).2,dotR]
   rw [transverseOnly,window]
   apply Finset.sum_eq_zero
   intro n hn

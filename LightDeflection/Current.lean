@@ -42,7 +42,8 @@ theorem ledger {q : History} (h : Stage1.FreelyEvolves Wave.tick q)
   have step : motion q (n+1) k i - motion q n k i =
       dotR c (dc q n i k)/2 + dotR p (dp q n i k)/2 := by
     unfold motion dc dp
-    rw [show n+1+1=n+2 by rfl,forced h n]
+    rw [show n+1+1=n+2 by rfl,forced h n,advance_formula]
+    simp only [advanceRow_formula]
     rw [add_sub_add_comm]
     exact congrArg₂ (· + ·) (tickWork _ _ c) (tickWork _ _ p)
   rw [step,show c = _ from (decompose x i k).1,show p = _ from (decompose x i k).2,
