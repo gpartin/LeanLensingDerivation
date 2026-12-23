@@ -30,3 +30,18 @@ The standalone project includes the optical analysis. The focused port groups th
 | FullSupport | Entire, Changing, ExitBalance, Delayed, FirstChange, PairedChanges, LoadCancellation, PumpMirror, Fading, PairLimit, Accumulation, Reduced, AllSites |
 | FixedTime | ReturnOrbit, ReturnSum, NoLimit, WorkDifference, Quadratic, PacketBound, InteractionBound, NetBound, WeakBound |
 | Persistence | Optimize, LimitBound, CrossCost, CrossSum, AllTimes, ReversalFloor, Sustained, WeakPassage |
+
+## Finite-flight and carrier-energy extension
+
+The selected extension contains seven proof modules (Flight, FlightBalance,
+FlightCenter, NativeFalloff, FlightAngle, FlightReturn and CarrierEnergy).
+`LightDeflection.Dynamic.Flyby.complete` proves that at a finite time cutoff
+a detector aperture covering the whole reachable patch gives the same weighted
+plane sum as the complete crossing scan. `LightDeflection.Dynamic.Flyby.Carrier.balance`
+proves the exact local two-layer carrier energy balance: the change equals
+local exchange plus the signed sum of bond flows. Carrier energy is nonnegative
+and the flow reverses sign on a reversed bond. The vacuum carrier has zero
+exchange. The two-plane angle and limiting results retain their explicit
+passage and tail assumptions. The native early angle has a vanishing
+impact-scaled linear response in its stated far-offset limit. These results
+do not establish the final outgoing angle of an arbitrary physical pulse.

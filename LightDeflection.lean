@@ -1,3 +1,4 @@
+import LightDeflection.CarrierEnergy
 import LightDeflection.WeakPassage
 import LightDeflection.AllSites
 import LightDeflection.NoLimit
