@@ -37,7 +37,7 @@ theorem launchData (a : Launch) (e : ℝ) (i : CubicSite) :
     linear_combination a.amp^2 * Real.sin_sq_add_cos_sq θ
   refine ⟨aux _,?_,?_⟩
   · apply Complex.ext <;> simp [beam,Wave.history,Wave.carrier,Wave.profile,Wave.tangent,mode]
-  · simp [W,wedge,beam,Wave.history,c3Zero]
+  · simp [wedge,beam,Wave.history,c3Zero]
 
 structure Bath (b : ℕ → Q) : Prop where
   free : Stage1.FreelyEvolves Wave.tick b

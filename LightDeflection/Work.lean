@@ -20,8 +20,12 @@ def bonds (i : CubicSite) (f : CubicSite → ℂ) :=
 
 theorem adjLap (a : C3) (x : CubicSite → C3) (i : CubicSite) (k : Fin 3) :
     adj a (lap x i) k = -bonds i (fun j => adj a (x j) k) := by
-  fin_cases k <;>
-    simp [adj,lap,scalarC19Laplacian,bonds,nb,Finset.mul_sum,
+  have hk : k = 0 ∨ k = 1 ∨ k = 2 := by revert k; decide
+  rcases hk with rfl | rfl | rfl <;>
+    simp only [adj_formula, Stage1.InfiniteDynamics.lap, scalarC19Laplacian, bonds, nb,
+      Finset.mul_sum,
+      Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+      Matrix.head_cons, Matrix.tail_cons,
       ← Finset.sum_add_distrib,← Finset.sum_sub_distrib,← Finset.sum_neg_distrib] <;>
     apply Finset.sum_congr rfl <;> intros <;> ring
 
@@ -31,14 +35,14 @@ theorem decompose (x : Q) (i : CubicSite) (k : Fin 3) :
     kickP (x.psi i) (x.chi i) (lap (W x) i) k =
       onP x i k + 2*bonds i (fun j => pullP x i j k) := by
   constructor
-  · simp only [kickC,c3Add,c3ScaleReal,onC,adjLap,pullC,add_right_inj,bonds,
-      lap,scalarC19Laplacian,nb]
+  · simp only [kickC_formula,c3Add,c3ScaleReal,onC,adjLap,pullC,add_right_inj,bonds,
+      Stage1.InfiniteDynamics.lap,scalarC19Laplacian,nb]
     rw [mul_neg,← neg_mul,Finset.mul_sum,Finset.mul_sum,Finset.mul_sum,← Finset.sum_add_distrib]
     apply Finset.sum_congr rfl
     intro d _
     push_cast
     ring
-  · simp only [kickP,c3Add,c3ScaleReal,onP,adjLap,pullP,add_right_inj,bonds]
+  · simp only [kickP_formula,c3Add,c3ScaleReal,onP,adjLap,pullP,add_right_inj,bonds]
     rw [mul_neg,← neg_mul,Finset.mul_sum,Finset.mul_sum]
     apply Finset.sum_congr rfl
     intro d _

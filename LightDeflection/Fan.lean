@@ -15,7 +15,8 @@ theorem pullLaw (t : Starting q j s u) (hb : Bath (Stage2.history s)) (hd : rise
   have eq : same (q 2) (Stage2.history s 2) i := endpointQuiet t hb hd
   have left := firstMatter t hb l hl
   have zero := (hb.axis 2 l).2.2.1
-  simp [pullC,pullP,W,adj,wedge,eq.1,eq.2,left,zero,yc,yp,matter2,reg2,
+  simp [pullC,pullP,adj_formula,wedge,eq.1,eq.2,left,zero,yc,yp,matter2,
+    reg2,
     (hb.axis 2 l).2.2.2]
   ring_nf
   trivial

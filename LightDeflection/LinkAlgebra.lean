@@ -37,14 +37,15 @@ theorem linkWork (w : ℝ) (A p r u v : ℂ) :
   ring
 
 theorem forceAtRest {q : History} (h : Stage1.FreelyEvolves Wave.tick q)
-    (n : ℕ) (i : CubicSite) (old : axial (q n) i) (now : axial (q (n+1)) i) :
+    (n : ℕ) (i : CubicSite) (old : axial (q n) i) (now : axial (q (n + 1)) i) :
     dc q n i 0 = gain * ∑ d : C19Neighbor, (c19Weight d:ℂ)*pullC (q (n+1)) i (nb i d) 0 ∧
     dp q n i 0 = gain * ∑ d : C19Neighbor, (c19Weight d:ℂ)*pullP (q (n+1)) i (nb i d) 0 := by
-  have hc : pullC (q (n+1)) i i 0 = 0 := by simp [pullC,axialArea now,adj,now.1]
-  have hp : pullP (q (n+1)) i i 0 = 0 := by simp [pullP,axialArea now,adj]
+  have hc : pullC (q (n+1)) i i 0 = 0 := by simp [pullC,axialArea now,adj_formula,now.1]
+  have hp : pullP (q (n+1)) i i 0 = 0 := by simp [pullP,axialArea now,adj_formula]
   obtain ⟨c,p⟩ := decompose (q (n+1)) i 0
   rw [dc,dp,forced h n]
-  simp only [advance,advanceRow,c,p,onC,onP,bonds,hc,hp,now.1,now.2.2.1,old.1,old.2.2.1,
+  simp only [advance_formula,advanceRow_formula,c,p,onC,onP,bonds,hc,hp,now.1,now.2.2.1,old.1,
+    old.2.2.1,
     gain,sub_zero,mul_zero,zero_add]
   constructor <;> ring
 

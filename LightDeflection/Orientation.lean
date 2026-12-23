@@ -22,7 +22,7 @@ theorem invertedNeighbor (c : ℤ) (i : CubicSite) (d : C19Neighbor) :
 theorem invertedLap (c : ℤ) (f : CubicSite → C3) (i : CubicSite) :
     lap (f ∘ invertAt c) i = lap f (invertAt c i) := by
   funext k
-  unfold lap scalarC19Laplacian
+  unfold lap Stage1.InfiniteDynamics.lap scalarC19Laplacian
   apply Fintype.sum_equiv revPerm
   intro d
   simp only [Function.comp_apply,show revPerm d = c19Reverse d by rfl,weightBack,
@@ -36,6 +36,7 @@ theorem reversedFree (c : ℤ) {q : History} (h : Stage1.FreelyEvolves Wave.tick
     have hw (i) : lap (W (inversion c y)) i = lap (W y) (invertAt c i) :=
       invertedLap c (W y) i
     have hc (i) : lap (inversion c y).chi i = lap y.chi (invertAt c i) := invertedLap _ _ _
+    rw [advance_formula, advance_formula]
     apply congrArg₂ (fun p r => (⟨p,r⟩ : Q)) <;> funext i
     · rw [hw]; rfl
     · rw [hw,hc]; rfl

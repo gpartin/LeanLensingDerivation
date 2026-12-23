@@ -39,7 +39,7 @@ def viewed (b : ℤ) (x : Q) : Q := ⟨x.psi ∘ mirror b,x.chi ∘ mirror b⟩
 theorem mirrorLap (b : ℤ) (f : CubicSite → C3) (i : CubicSite) :
     lap (f ∘ mirror b) i = lap f (mirror b i) := by
   funext k
-  unfold lap scalarC19Laplacian
+  unfold lap Stage1.InfiniteDynamics.lap scalarC19Laplacian
   apply Fintype.sum_equiv flipDir
   intro d
   simp only [Function.comp_apply,keepWeight,← show nb = infiniteGeometry.neighbor from rfl,
@@ -55,6 +55,7 @@ theorem mirrorAdvance (b : ℤ) (x y : Q) :
   have hw (i : CubicSite) : lap (W (viewed b y)) i = lap (W y) (mirror b i) := by
     rw [w,mirrorLap]
   have hc (i : CubicSite) : lap (viewed b y).chi i = lap y.chi (mirror b i) := mirrorLap _ _ _
+  rw [advance_formula, advance_formula]
   apply stateEq <;> intro i
   · change advanceRow _ _ _ (kickP _ _ (lap (W (viewed b y)) i)) = _
     rw [hw]

@@ -41,7 +41,7 @@ theorem varyingLink (x y : Q) (i j : CubicSite) :
     unfold areaChange; ring
   have neg (a b c : ℂ) : a - (-b/361 + -c/361) = a+b/361+c/361 := by ring
   have sub (a b : ℂ) : (a-b)/361 = a/361 + -b/361 := by ring
-  simp only [linkPair,pullC,pullP,adj,Matrix.cons_val_zero,
+  simp only [linkPair,pullC,pullP,adj_formula,Matrix.cons_val_zero,
     neg_mul,neg,sub,addDot]
   have a := step (x.psi i 1) (x.chi i 1) (W x j 0) (y.chi i 0) (y.psi i 0)
   have b := step (x.psi i 2) (x.chi i 2) (W x j 1) (y.chi i 0) (y.psi i 0)

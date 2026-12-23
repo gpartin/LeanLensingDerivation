@@ -27,21 +27,23 @@ theorem initial (a : Launch) (e : ℝ) {A : Patch} {j : CubicSite} (h : isolated
     Starting (packet a e A (depth j) s) j s ((beam a e 1).chi j 0) := by
   refine ⟨launched _ _ _ _ _,?_,?_,?_,?_⟩
   · intro i hi
-    simp [same,packet,cross,evolve,join,not_le.mpr hi]
+    simp [same,packet,cross,Stage1.InfiniteDynamics.evolve,join,not_le.mpr hi]
   · intro i hi
-    simp [same,packet,cross,evolve,join,not_le.mpr hi]
+    simp [same,packet,cross,Stage1.InfiniteDynamics.evolve,join,not_le.mpr hi]
   · funext i
     by_cases hi : depth i ≤ depth j
-    · funext k; fin_cases k <;> simp [W,wedge,packet,cross,source,evolve,join,prepared,hi]
-    · simpa [W,packet,cross,evolve,join,hi] using axialArea (gravityAxial s 1 i)
+    · funext k; fin_cases k <;> simp [wedge,packet,cross,source,
+      Stage1.InfiniteDynamics.evolve,join,prepared,hi]
+    · simpa [W, Stage1.InfiniteDynamics.W,packet,cross,Stage1.InfiniteDynamics.evolve,join,
+      hi] using axialArea (gravityAxial s 1 i)
   · intro i hi
     by_cases ij : i = j
     · subst i
-      simp [packet,cross,evolve,join,source,prepared,h.1]
+      simp [packet,cross,Stage1.InfiniteDynamics.evolve,join,source,prepared,h.1]
     · have na : i ∉ A := fun h' => by have := h.2 i h' ij; omega
       by_cases l : depth i ≤ depth j
-      · simp [packet,cross,evolve,join,l,source,prepared,na,ij,vacuum]
-      · simpa [packet,cross,evolve,join,l,ij] using (gravityAxial s 1 i).1
+      · simp [packet,cross,Stage1.InfiniteDynamics.evolve,join,l,source,prepared,na,ij,vacuum]
+      · simpa [packet,cross,Stage1.InfiniteDynamics.evolve,join,l,ij] using (gravityAxial s 1 i).1
 
 variable {q : History} {j : CubicSite} {s : ℝ} {u : ℂ}
 
@@ -53,7 +55,7 @@ theorem firstMatter (t : Starting q j s u) (hb : Bath (Stage2.history s))
     (q 2).psi l = (Stage2.history s 2).psi l := by
   have z : W (Stage2.history s 1) = 0 := funext fun i => axialArea (hb.axis 1 i)
   rw [forced t.free 0,forced hb.free 0]
-  simp only [advance,t.flat,z,(t.prev l hl).1,(t.now l hl).1,(t.now l hl).2]
+  simp only [advance_formula,t.flat,z,(t.prev l hl).1,(t.now l hl).1,(t.now l hl).2]
 
 theorem firstField (t : Starting q j s u) (l : CubicSite) (hl : depth j < depth l) :
     (q 2).chi l 0 = gain * ∑ v : C19Neighbor, (c19Weight v:ℂ)*
@@ -68,7 +70,9 @@ theorem firstField (t : Starting q j s u) (l : CubicSite) (hl : depth j < depth 
   apply Finset.sum_congr rfl
   intro d _
   have b : depth j - 1 ≤ depth (nb l d) := by rw [stepDepth]; have := (bounds d).1; omega
-  simp [pullC,t.flat,adj,t.spot _ b]
+  have flat : W (q 1) (nb l d) = 0 := congrFun t.flat _
+  rw [pullC, flat]
+  simp [adj_formula,t.spot _ b]
 
 theorem atNeighbor (t : Starting q j s u) (d : C19Neighbor) (hd : 0 < rise d) :
     (q 2).chi (nb j d) 0 = (c19Weight d:ℂ)*(gain*u) := by

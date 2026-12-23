@@ -69,3 +69,9 @@ Lean 4.36.0. Run `python verify.py` from this directory. Run `python check_wake.
 | [Maxwell](https://github.com/gpartin/LeanMaxwellDerivation/blob/8ba1c40fa36fa88d01a8c658680f2f33d920c64f/LeanMaxwellDerivation/Transport.lean) | Vacuum energy flux check |
 
 The earlier Metric V2 layer calculation informed the question. No unpinned V2 code, dark matter witness, simulation or LeanPool import is required.
+
+
+## Reviewed LeanPool shared evolution
+
+The unrestricted native two-field time step and its uniqueness proof now import C19Core.Extensions.InfiniteDynamics, using the reviewed consolidation from [LeanPool #1497](https://github.com/LeanPool/lean-pool/pull/1497). Existing physical claims and the original named readout interfaces remain unchanged.
+The adapted LeanPool review changes retain their Apache-2.0 license (LICENSE-LeanPool).

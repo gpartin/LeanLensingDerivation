@@ -9,7 +9,7 @@ variable {q : History} {j : CubicSite} {s : ℝ} {u : ℂ}
 
 theorem polarQuiet {x y : Q} {i : CubicSite} (a : axial x i) (b : axial y i) :
     polarization x y i = 0 := by
-  simp [polarization,linkPair,dotR,pullC,pullP,adj,axialArea a,a.1,b.1,b.2.2.1]
+  simp [polarization,linkPair,dotR,pullC,pullP,adj_formula,axialArea a,a.1,b.1,b.2.2.1]
 
 theorem initialBalance (t : Starting q j s u) (hb : Bath (Stage2.history s)) :
     2 * balanceMoment q (lateral j) (screen j) 2 = moment q (lateral j) (screen j) 2 := by

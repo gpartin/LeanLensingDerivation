@@ -7,7 +7,7 @@ variable (a : Launch) (e : ℝ) (cut : ℤ) {b : ℕ → Q}
 
 def run (b : ℕ → Q) := cross cut (beam a e) b
 
-theorem first (hb : Bath b) (i : CubicSite) (hi : depth i = cut+2) :
+theorem first (hb : Bath b) (i : CubicSite) (hi : depth i = cut + 2) :
     let q := run a e cut b
     (q 2).chi i 0 = gain*(beam a e 1).chi (back i) 0 ∧
     (q 2).psi i 0 = 0 ∧ (q 2).chi i 0 ≠ 0 ∧
@@ -16,14 +16,14 @@ theorem first (hb : Bath b) (i : CubicSite) (hi : depth i = cut+2) :
   have t : Arrival q b 0 i :=
     incoming (Wave.native_wave (mode a) e) hb.free hb.axis 0 i (by omega)
   have orig : same (q 1) (beam a e 1) (back i) := by
-    simp [same,q,run,cross,evolve,join,retreat,hi]
+    simp [same,q,run,cross,Stage1.InfiniteDynamics.evolve,join,retreat,hi]
   have hw : W (q 1) (back i) 1 = 0 :=
     (seed a e cut b (back i) (by rw [retreat]; omega)).2.2
   have v : (q 2).psi i 0 = 0 := by simpa [hw] using t.psi
   have h := (front a e cut hb 1 i (by omega)).1.signal
   refine ⟨?_,v,h.resolve_right (not_not.mpr v),?_⟩
   · simpa [hw,orig.2] using t.chi
-  · simp [W,wedge,v,show (q 2).psi i 2 = _ from t.matter]
+  · simp [wedge,v,show (q 2).psi i 2 = _ from t.matter]
 
 /-- The new matter component comes from the previous site's area and
 the receiving regulator. Both phases are retained. -/

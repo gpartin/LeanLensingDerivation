@@ -9,21 +9,24 @@ theorem tipInput (q : History) {A : Patch} {j : CubicSite} (h : isolated A j) (s
     Starting (releaseWave q A (depth j) s) j s ((q 1).chi j 0) := by
   refine ⟨free _ _ _,?_,?_,?_,?_⟩
   · intro i hi
-    simp [same,releaseWave,cross,evolve,join,not_le.mpr hi]
+    simp [same,releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,not_le.mpr hi]
   · intro i hi
-    simp [same,releaseWave,cross,evolve,join,not_le.mpr hi]
+    simp [same,releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,not_le.mpr hi]
   · funext i
     by_cases hi : depth i ≤ depth j
-    · funext k; fin_cases k <;> simp [W,wedge,releaseWave,cross,evolve,join,truncateWave,hi]
-    · simpa [W,releaseWave,cross,evolve,join,hi] using axialArea (gravityAxial s 1 i)
+    · funext k; fin_cases k <;> simp [wedge,releaseWave,cross,
+      Stage1.InfiniteDynamics.evolve,join,truncateWave,hi]
+    · simpa [W, Stage1.InfiniteDynamics.W,releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,
+      hi] using axialArea (gravityAxial s 1 i)
   · intro i hi
     by_cases ij : i = j
     · subst i
-      simp [releaseWave,cross,evolve,join,truncateWave,h.1]
+      simp [releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,truncateWave,h.1]
     · have na : i ∉ A := fun h' => by have := h.2 i h' ij; omega
       by_cases l : depth i ≤ depth j
-      · simp [releaseWave,cross,evolve,join,l,truncateWave,na,ij,vacuum]
-      · simpa [releaseWave,cross,evolve,join,l,ij] using (gravityAxial s 1 i).1
+      · simp [releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,l,truncateWave,na,ij,vacuum]
+      · simpa [releaseWave,cross,Stage1.InfiniteDynamics.evolve,join,l,
+        ij] using (gravityAxial s 1 i).1
 
 
 variable {q r : History} {j : CubicSite} {s : ℝ} {u : ℂ}
