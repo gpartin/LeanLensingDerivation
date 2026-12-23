@@ -1,4 +1,4 @@
-import LightDeflection.FlightReturn
+import LightDeflection.Current
 import LightDeflection.Routes
 noncomputable section
 namespace LightDeflection.Dynamic.Flyby.Carrier
@@ -17,7 +17,7 @@ theorem vacuum (x : Q) (i : CubicSite) (p : x.psi i = c3Zero)
     (c : density (x.chi i) = 361) : forcing x i = 0 := by
   unfold forcing onC
   rw [c,p]
-  simp [adj_formula,density,c3Zero,LeanDirac.c3Zero]
+  simp [adj_formula,density,c3Zero]
 
 theorem freeCarrier {k : Wave.V} (m : Wave.Mode k) (e : ℝ) (n : ℕ) (i : CubicSite) :
     exchange (Wave.history m e) n i = 0 := by
@@ -28,7 +28,7 @@ theorem kickSplit (x : Q) (i : CubicSite) :
     kickC (x.psi i) (x.chi i) (lap (W x) i) (lap x.chi i) 0 =
     forcing x i + 2*bonds i (fun j => x.chi j 0) := by
   simp only [kickC_formula,c3Add,c3ScaleReal,forcing,onC,bonds,lap,
-    Stage1.InfiniteDynamics.lap,scalarC19Laplacian,nb,LeanDirac.c3Add,LeanDirac.c3ScaleReal]
+    Stage1.InfiniteDynamics.lap,scalarC19Laplacian,nb]
   push_cast
   rw [show (∑ d : C19Neighbor, (c19Weight d:ℂ) *
         (x.chi i 0 - x.chi (infiniteGeometry.neighbor i d) 0)) =

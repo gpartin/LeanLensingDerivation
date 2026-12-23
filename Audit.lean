@@ -218,3 +218,13 @@ run_cmd do
 #print axioms LightDeflection.Dynamic.sustainedRatio
 #print axioms LightDeflection.Dynamic.reversalAlternative
 #print axioms LightDeflection.Dynamic.weakPassage
+
+-- LeanPool #1506 finite-flight extension and shared reflection lemmas.
+#print axioms LightDeflection.Dynamic.Flyby.complete
+#print axioms LightDeflection.Dynamic.Flyby.Carrier.balance
+#print axioms LightDeflection.Dynamic.Flyby.armFlip
+#print axioms LightDeflection.Dynamic.Flyby.litReflection
+#print axioms LightDeflection.Dynamic.Flyby.blankReflection
+#print axioms LightDeflection.Dynamic.Flyby.reflectedApertureZero
+#print axioms LightDeflection.Dynamic.Flyby.momentZero
+#print axioms LightDeflection.Dynamic.Flyby.directionZero
