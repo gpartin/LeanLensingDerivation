@@ -1,4 +1,5 @@
 import LightDeflection.CarrierEnergy
+import LightDeflection.FlightReturn
 import LightDeflection.WeakPassage
 import LightDeflection.AllSites
 import LightDeflection.NoLimit

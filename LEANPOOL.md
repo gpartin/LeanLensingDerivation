@@ -36,8 +36,9 @@ The standalone project includes the optical analysis. The focused port groups th
 The selected extension contains seven proof modules (Flight, FlightBalance,
 FlightCenter, NativeFalloff, FlightAngle, FlightReturn and CarrierEnergy).
 `LightDeflection.Dynamic.Flyby.complete` proves that at a finite time cutoff
-a detector aperture covering the whole reachable patch gives the same weighted
-plane sum as the complete crossing scan. `LightDeflection.Dynamic.Flyby.Carrier.balance`
+every detector aperture containing the reachable patch at N+1 gives the same weighted
+plane sum of the time-integrated current over all components after subtracting
+the matching empty-launch control. `LightDeflection.Dynamic.Flyby.Carrier.balance`
 proves the exact local two-layer carrier energy balance: the change equals
 local exchange plus the signed sum of bond flows. Carrier energy is nonnegative
 and the flow reverses sign on a reversed bond. The vacuum carrier has zero
@@ -45,3 +46,9 @@ exchange. The two-plane angle and limiting results retain their explicit
 passage and tail assumptions. The native early angle has a vanishing
 impact-scaled linear response in its stated far-offset limit. These results
 do not establish the final outgoing angle of an arbitrary physical pulse.
+
+Review corrections from [LeanPool PR #1506](https://github.com/LeanPool/lean-pool/pull/1506),
+specifically [511c7843](https://github.com/LeanPool/lean-pool/commit/511c7843727c615bb96a1968b2e204f1edd54e75),
+reuse the existing arm reflection and factor the enlarged-aperture cancellation
+into a shared lemma for net and sign-selected crossing sums. The root import retains
+all earlier declarations.
