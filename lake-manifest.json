@@ -9,9 +9,9 @@
       "name": "LeanMaxwellDerivation",
       "scope": "",
       "url": "https://github.com/gpartin/LeanMaxwellDerivation.git",
-      "rev": "8ba1c40fa36fa88d01a8c658680f2f33d920c64f",
+      "rev": "d449d19b82332a442e2d974a8455f0fb38c575c5",
       "inherited": false,
-      "inputRev": "8ba1c40fa36fa88d01a8c658680f2f33d920c64f",
+      "inputRev": "d449d19b82332a442e2d974a8455f0fb38c575c5",
       "type": "git"
     },
     {
@@ -21,9 +21,9 @@
       "name": "LeanMetricDerivation",
       "scope": "",
       "url": "https://github.com/gpartin/LeanMetricDerivation.git",
-      "rev": "baecb6ed73140d018e817291b609d29e85c48594",
+      "rev": "39fcff2824d2541fabf0eef18b7a6328c4ea20f9",
       "inherited": false,
-      "inputRev": "baecb6ed73140d018e817291b609d29e85c48594",
+      "inputRev": "39fcff2824d2541fabf0eef18b7a6328c4ea20f9",
       "type": "git"
     },
     {
@@ -33,16 +33,16 @@
       "name": "LeanGravityDerivation",
       "scope": "",
       "url": "https://github.com/gpartin/LeanGravityDerivation.git",
-      "rev": "dc0c63d353f2d241147eff7d3fd59e23cf5a8c4d",
+      "rev": "dc5d8faa1a1dc758f769272e4662f26356aca88e",
       "inherited": false,
-      "inputRev": "dc0c63d353f2d241147eff7d3fd59e23cf5a8c4d",
+      "inputRev": "dc5d8faa1a1dc758f769272e4662f26356aca88e",
       "type": "git"
     },
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanGaugeDerivation.git",
-      "rev": "f6de20bd2b62e6c4960f279b0f2e3745242ec32e",
-      "inputRev": "f6de20bd2b62e6c4960f279b0f2e3745242ec32e",
+      "rev": "391a88eec98b864e2fa1b02ad057493bd35c94fd",
+      "inputRev": "391a88eec98b864e2fa1b02ad057493bd35c94fd",
       "subDir": null,
       "scope": "",
       "inherited": true,
@@ -53,8 +53,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/LeanDiracDerivation.git",
-      "rev": "ea8060a4994a36c8b0f7c457f859759a680bc1de",
-      "inputRev": "ea8060a4994a36c8b0f7c457f859759a680bc1de",
+      "rev": "75718806f18c53429acbafd907627b794a8ea7ce",
+      "inputRev": "75718806f18c53429acbafd907627b794a8ea7ce",
       "subDir": null,
       "scope": "",
       "inherited": true,
@@ -65,8 +65,8 @@
     {
       "type": "git",
       "url": "https://github.com/gpartin/C19Core.git",
-      "rev": "49a92eebe11889fa9c152906d7bf5aa3e10b93ff",
-      "inputRev": "49a92eebe11889fa9c152906d7bf5aa3e10b93ff",
+      "rev": "08d4e14fc0b26857a08f631224cb58794a5abeae",
+      "inputRev": "08d4e14fc0b26857a08f631224cb58794a5abeae",
       "subDir": null,
       "scope": "",
       "inherited": false,
