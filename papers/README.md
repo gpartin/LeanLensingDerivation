@@ -1,6 +1,6 @@
 # Research paper
 
-Greg D. Partin (2026). *Finite-time transverse energy transport in a nonlinear C19 lattice*. Version 1.0.0 preprint.
+Greg D. Partin (2026). *Finite-time transverse energy transport in a nonlinear C19 lattice*. Version 1.0 preprint.
 
 - [Read the paper (PDF)](LeanLensingDerivation.pdf)
 - [Editable LaTeX source](LeanLensingDerivation.tex)
