@@ -1,0 +1,84 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\emergencystretch=3em
+\author{Greg D. Partin\\Emergent Physics Lab\\\href{https://orcid.org/0009-0004-0327-6528}{ORCID: 0009-0004-0327-6528}}
+\date{December 25, 2026}
+\title{Finite-time transverse energy transport in a nonlinear C19 lattice}
+\begin{document}
+\maketitle
+\begin{abstract}
+A compact patch of a diagonal Maxwell carrier on the C19 lattice meets a weak prepared point source. The initial component-resolved transfer is straight, followed by a strictly inward transfer one update later in the stated geometry. Exact finite detector and local carrier-energy balances identify the remaining passage problem; persistent inward cumulative work requires uniform tail hypotheses. No unrestricted far-field deflection angle is derived.
+\end{abstract}
+\section{Native lattice model}
+The fixed v40.5 (FlatV37/V3.7) model carries two complex three-vectors $\Psi_i,\chi_i$ per cubic site. Set $\chi_0=\kappa=19$, $B=1$, $\rho_q=q^\dagger q$, $S_i=\rho_{\Psi_i}+\rho_{\chi_i}$ and $W_i=\chi_i\times\Psi_i$. The bilinear cross product is extended over $\mathbb C$. With six face offsets of weight 2 and twelve edge offsets of weight 1, define
+\[
+(Df)_i=\sum_{n\in N_{19}}w_n(f_i-f_{i+n}),\quad G_i=(DW)_i,\quad H_i=(D\chi)_i.
+\]
+Both bond orientations are counted. The action is $L=T-U$, where
+\begin{align*}
+T&=\tfrac12\sum_i(\|\dot\Psi_i\|^2+\|\dot\chi_i\|^2),\\
+U&=\sum_i\left[\frac{(\rho_{\chi_i}-361)^6}{4\cdot19^8}
++\tfrac12\rho_{\chi_i}\rho_{\Psi_i}+\tfrac14\rho_{\Psi_i}^2\right]\\
+&\quad+\sum_{i,n} w_n\left[\frac{\|W_{i+n}-W_i\|^2}{722}+\frac{\|\chi_{i+n}-\chi_i\|^2}{2}\right].
+\end{align*}
+Its local equations, written in lattice units, are
+\begin{align}
+\ddot\Psi_i&=-S_i\Psi_i-\frac{2}{361}(G_i\times\overline\chi_i),\\
+\ddot\chi_i&=-\left[\rho_{\Psi_i}+\frac{3(\rho_{\chi_i}-361)^5}{19^8}\right]\chi_i
+-\frac{2}{361}(\overline\Psi_i\times G_i)-2H_i.
+\end{align}
+The overbar is componentwise conjugation. The discrete dynamics used below are the synchronous centered rule
+\begin{equation}
+q_i^{m+1}=2q_i^m-q_i^{m-1}+h^2a_i(q^m),\quad q=(\Psi,\chi).
+\end{equation}
+For an infinite lattice only the incident local variation is needed, avoiding any assumption of finite total background energy. Discrete readouts are specified separately from continuous-time Hamiltonian conservation.
+\section{Launch, control and detector}
+The carrier travels along $(0,1,1)$, with nonzero component-0 amplitude and component-2 bias satisfying $a^2+b_0^2=361$. A finite launch patch is spliced at the plane $i_1+i_2=c$ into the rotating point-source history; outside the incoming patch the fields are vacuum. The comparison uses the same source, splice and update with the incoming carrier replaced by vacuum. Both evolve freely after the two initial layers. After $N$ updates the histories agree outside the finite $N$-step enlargement of the patch. All-component carrier readings subtract the matching empty-launch history, including changes in its axial field.
+
+Use $h=1/19$. For a component $u$, its local kinetic readout $K_m=|u^{m+1}-u^m|^2/(2h^2)$ gives
+\[
+K_{m+1}-K_m=\tfrac12\operatorname{Re}\big[a(u^{m+1})\overline{(u^{m+2}-u^m)}\big].
+\]
+The neighbor-dependent work contribution $F(i,j)$ is defined from the full coupled force and the two-layer difference, after removing its common weight factor. Antisymmetrization produces incoming bond work
+\[
+J(i\leftarrow j)=\frac{w_{ij}}2[F(i,j)-F(j,i)].
+\]
+The symmetric work and stored-potential contributions remain local. This exact allocation preserves bond reversal, but does not by itself make the nonlinear sampled Hamiltonian constant.
+
+The directional readout weights incoming bond work by displacement projections along $(0,1,1)$ (forward) and $(0,1,-1)$ (sideways). On positive impact $i_1-i_2>0$, negative sideways is inward. The matched control is subtracted before summing over a finite aperture and time window. Mirror reflection reverses sideways and preserves forward; the original centered Maxwell carrier is a zero-sideways calibration. A ratio of sideways to forward is used only when the forward denominator is positive.
+
+\section{First-turn result and full-passage limits}
+In the theorem \texttt{LightDeflection.Dynamic.behindTip}, the splice passes through the leading tip, with lateral offset at least two, and every other launch site at least two depth layers behind it. For sufficiently weak positive source strength the first component-0 arrival has forward positive reading and zero sideways reading. The unique advancing leading bond is parallel to the beam. On the next update, all seven advancing links give strictly positive forward and strictly inward transverse sums; the latter is equal to the six-site detector contrast. This is an early transfer response, rather than a formula for the final angle.
+
+The theorem \texttt{allSitesTest} characterizes the sign of cumulative component-0 reading for any finite detector containing the entire reachable patch. Inward sign is equivalent to the change of an adjusted patch moment being smaller than the accumulated remainder. The separate obstruction \texttt{noUniversalLimit} gives a period-three unrestricted free history with zero regulator field and zero component-0 current whose accumulated change term fails to converge. It is not a counterexample involving the specific prepared Maxwell pulse, but excludes an unconditional inference of convergence.
+
+For the diagonal two-site launch, \texttt{cannotReverseAlone} bounds the joint-change penalty by half the initial inward magnitude at each fixed cutoff for small enough positive source strength. The allowed strength can depend on the cutoff. For persistence (theorem \texttt{weakPassage}), let $s$ denote strength and $m$ the limit of initial inward magnitude divided by $s$ as $s\to0^+$. Impose a bound $R$ on the zero-source reference total at every cutoff and a bound $Cs^2$ on the response penalty, uniformly in cutoff at small $s$. If $2\sqrt{CR}<m$, the six-site cumulative reading stays negative from update two and converges to a negative limit at sufficiently weak strength. The estimates and strict margin are hypotheses, not consequences of finite propagation alone.
+
+\section{Finite flight and the carrier-energy extension}
+The finite flight extension uses a plane scan of the weighted, time-integrated crossing currents over every component after subtracting the control. The proof \texttt{LightDeflection.Dynamic.Flyby.complete} identifies the accumulated detector reading from any aperture containing the reachable patch at $N+1$ with the complete crossing scan at cutoff $N$. It therefore controls aperture omission for the stated finite horizon and does not require summing an infinite background.
+
+The theorem \texttt{LightDeflection.Dynamic.Flyby.Carrier.balance} establishes an exact local two-layer nonnegative carrier-energy difference equal to a local exchange term plus a signed sum of bond flows. Summing over a region cancels interior reverse flows. The vacuum carrier has zero exchange. This separates carrier transport from local energy conversion and prevents interpreting a signed polarization readout as all energy transported. The two-plane angle and passage-to-limit estimates require additional explicit tail and positive-forward assumptions. The early angle has vanishing impact-scaled linear response in its stated far-offset limit; this is not an astronomical bending law.
+
+\section{Reproducibility and scope}
+The accepted source commit is \url{https://github.com/gpartin/LeanLensingDerivation/tree/e4d6feb1cb68f54ecab7dcf7facc51c7c1fc4ae3}. The guide \texttt{LEANPOOL.md} maps the eight original port groups and seven finite-flight extension modules to source. The verified project card \texttt{c19-light-deflection} has entry \texttt{LeanPool.C19LightDeflection}; merged PRs \href{https://github.com/LeanPool/lean-pool/pull/1407}{1407} (original; \nolinkurl{44167a341e1a72c107bf50790045832b41a12247}) and \href{https://github.com/LeanPool/lean-pool/pull/1506}{1506} (extension; \nolinkurl{8938132eae6adad5e81f3ab615f919b72a5214b6}) contain the formalized results. Use the committed toolchain and manifest and run \texttt{python verify.py} and \texttt{python check\_pins.py} from the source root.
+
+The separate optical model is outside the accepted port. The derived transfer is native-model data, not measured photon deflection. A calibrated, sustained incoming wave, controlled outgoing angle and physical relation to gravitational mass remain to be proved; no comparison with general-relativistic lensing observations is claimed.
+\section*{Research and artifact provenance}
+G. D. Partin directed the research and selected the underlying framework. AI assistants produced most of the Lean proofs and the LeanPool port, and assisted with preparing this manuscript. This is a report of the formal results and their stated assumptions, not a report of physical measurements or independent empirical validation. LeanPool verification establishes the cited mathematical statements, not the empirical validity of the proposed lattice model.
+This manuscript is licensed under \href{https://creativecommons.org/licenses/by-nc-nd/4.0/}{CC BY-NC-ND 4.0}; the separate Lean proof artifacts retain their own licenses.
+\begin{thebibliography}{9}
+\bibitem{core} G. D. Partin, \emph{C19Core: native variational dynamics and shared lattice results}, \url{https://github.com/gpartin/C19Core}.
+\bibitem{gravity} G. D. Partin, \emph{LeanGravityDerivation}, \url{https://github.com/gpartin/LeanGravityDerivation}.
+\bibitem{lean} L. de Moura and S. Ullrich, \emph{The Lean 4 Theorem Prover and Programming Language}, CADE-28 (2021), pp. 625--635, \url{https://doi.org/10.1007/978-3-030-79876-5_37}.
+\bibitem{mathlib} The mathlib Community, \emph{The Lean Mathematical Library}, CPP (2020), \url{https://doi.org/10.1145/3372885.3373824}.
+\bibitem{artifact} G. D. Partin, \emph{LeanLensingDerivation}, public Lean artifact, \url{https://github.com/gpartin/LeanLensingDerivation}.
+\bibitem{pool} LeanPool, C19 formalization, merged pull request(s) 1407, 1506, \url{https://github.com/LeanPool/lean-pool}.
+\end{thebibliography}
+\end{document}

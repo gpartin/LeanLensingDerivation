@@ -10,3 +10,15 @@ repository-code: "https://github.com/gpartin/LeanLensingDerivation"
 keywords:
   - "Lean 4"
   - "formal verification"
+
+preferred-citation:
+  type: article
+  title: "Finite-time transverse energy transport in a nonlinear C19 lattice"
+  authors:
+    - family-names: "Partin"
+      given-names: "Greg D."
+      orcid: "https://orcid.org/0009-0004-0327-6528"
+  year: 2026
+  doi: "10.5281/zenodo.25642129"
+  url: "https://doi.org/10.5281/zenodo.25642129"
+  notes: "Version 1.0.0 preprint; cite the exact software commit separately."
