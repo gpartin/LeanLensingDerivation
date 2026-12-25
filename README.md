@@ -1,5 +1,7 @@
 # LeanLensingDerivation — Gravitational lensing in C19
 
+**Research paper:** [read the preprint](papers/LeanLensingDerivation.pdf) ([citation and manuscript license](papers/README.md)) | [Zenodo DOI 10.5281/zenodo.25642129](https://doi.org/10.5281/zenodo.25642129).
+
 [Explore the research](https://emergentphysicslab.com/blog/lensing-part-2-does-the-rest-of-the-pulse-bend) · [Support the lab monthly](https://emergentphysicslab.com/sponsor)
 
 [Start with the five V1 theorems and the source map](LEANPOOL.md). G. D. Partin directed this work. AI assistants wrote the Lean proofs.
