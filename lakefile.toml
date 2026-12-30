@@ -7,19 +7,19 @@ name = "LightDeflection"
 [[require]]
 name = "LeanGravityDerivation"
 git = "https://github.com/gpartin/LeanGravityDerivation.git"
-rev = "0d753446f6f811b0218434682cffff8fbd679a7a"
+rev = "bb55140f90c46d650bcb009d0a22b9cfbfe88d8e"
 
 [[require]]
 name = "LeanMetricDerivation"
 git = "https://github.com/gpartin/LeanMetricDerivation.git"
-rev = "749eec603baaf6274f8814816971b05591efd3b5"
+rev = "83030554a9bf36d0312b07d648def332041a4270"
 
 [[require]]
 name = "LeanMaxwellDerivation"
 git = "https://github.com/gpartin/LeanMaxwellDerivation.git"
-rev = "b36483c9e01a4a99135461d6e7b66396ca713c76"
+rev = "c468fc7dd05f2aa8104ee277f2e2d085b097ef99"
 
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "6e13055f085dd4d867eaabdab9ec70e44fb68b7c"
+rev = "0604380407f4bf6806e378802ae226bcc0826383"
