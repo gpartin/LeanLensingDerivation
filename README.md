@@ -62,7 +62,7 @@ Here s scales the weak source. The fractional reduction of the clock at distance
 
 ## Reproduce
 
-Lean 4.36.0. Run `python verify.py` from this directory. Run `python check_wake.py` for the paired paths and their exact first variations. For the leading edge arithmetic run `python check_dynamic.py`. For the independent two-mode calculation run `python check_lensing.py`. After the build, run `python check_pins.py` to compare the dependency checkouts with the lockfile and `python check_sign.py` for the independent arithmetic check. The verifier builds every proof module, checks module coverage, and checks transitive axiom dependencies. The local cache uses ignored Lake overrides. The tracked manifest pins the Git dependencies. The verifier and audit are adapted from the MIT-licensed Gravity verification scripts.
+Lean 4.37.0. Run `python verify.py` from this directory. Run `python check_wake.py` for the paired paths and their exact first variations. For the leading edge arithmetic run `python check_dynamic.py`. For the independent two-mode calculation run `python check_lensing.py`. After the build, run `python check_pins.py` to compare the dependency checkouts with the lockfile and `python check_sign.py` for the independent arithmetic check. The verifier builds every proof module, checks module coverage, and checks transitive axiom dependencies. The local cache uses ignored Lake overrides. The tracked manifest pins the Git dependencies. The verifier and audit are adapted from the MIT-licensed Gravity verification scripts.
 
 | Direct owner | Reused result |
 | --- | --- |
