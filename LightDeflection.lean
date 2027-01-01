@@ -1,3 +1,4 @@
+import LightDeflection.GlobalImpulse
 import LightDeflection.CarrierEnergy
 import LightDeflection.FlightReturn
 import LightDeflection.WeakPassage
