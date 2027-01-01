@@ -13,7 +13,7 @@ private meta def allowedFoundationAxiom (name : Name) : Bool :=
   name == ``propext || name == ``Classical.choice || name == ``Quot.sound
 
 run_cmd do
-  let expected : List String := ["LightDeflection.Flight", "LightDeflection.FlightBalance", "LightDeflection.FlightCenter", "LightDeflection.NativeFalloff", "LightDeflection.FlightAngle", "LightDeflection.FlightReturn", "LightDeflection.CarrierEnergy", "LightDeflection", "LightDeflection.Bounds", "LightDeflection.Bundle", "LightDeflection.Controls", "LightDeflection.Flux", "LightDeflection.Optics", "LightDeflection.Phase", "LightDeflection.Point", "LightDeflection.Response",
+  let expected : List String := ["LightDeflection.GlobalImpulse", "LightDeflection.Flight", "LightDeflection.FlightBalance", "LightDeflection.FlightCenter", "LightDeflection.NativeFalloff", "LightDeflection.FlightAngle", "LightDeflection.FlightReturn", "LightDeflection.CarrierEnergy", "LightDeflection", "LightDeflection.Bounds", "LightDeflection.Bundle", "LightDeflection.Controls", "LightDeflection.Flux", "LightDeflection.Optics", "LightDeflection.Phase", "LightDeflection.Point", "LightDeflection.Response",
     "LightDeflection.Inner",
     "LightDeflection.SlowPhase",
     "LightDeflection.Entry",
@@ -228,3 +228,8 @@ run_cmd do
 #print axioms LightDeflection.Dynamic.Flyby.reflectedApertureZero
 #print axioms LightDeflection.Dynamic.Flyby.momentZero
 #print axioms LightDeflection.Dynamic.Flyby.directionZero
+
+-- Historical research recovery: full causal-support projected impulse.
+#print axioms LightDeflection.Dynamic.Flyby.GlobalImpulse.noSpringImpulse
+#print axioms LightDeflection.Dynamic.Flyby.GlobalImpulse.transferLaw
+#print axioms LightDeflection.Dynamic.Flyby.GlobalImpulse.globalImpulse
